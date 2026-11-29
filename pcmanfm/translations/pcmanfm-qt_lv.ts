@@ -1624,7 +1624,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
         <location filename="../application.cpp" line="864"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1951,12 +1951,12 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferencesdialog.cpp" line="657"/>
         <source>The typed shortcut was reserved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ievadītais īsinājumtaustiņš ir rezervēts.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="685"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Brīdinājums: atrasts neviennozīmīgs īsinājumtaustiņš!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -2239,7 +2239,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Īsinājumtaustiņi</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
@@ -2499,34 +2499,35 @@ var būt jebkura pielāgotu opciju kopa.</translation>
     <message>
         <location filename="../preferences.ui" line="1035"/>
         <source>Filter...</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtrēt...</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1045"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Lai mainītu īsinājumtaustiņu, veiciet uz tā dubultklikšķi.
+Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu, izmantojiet modificētājtaustiņu.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1065"/>
         <source>Action</source>
-        <translation type="unfinished">Darbība</translation>
+        <translation>Darbība</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1070"/>
         <source>Shortcut</source>
-        <translation type="unfinished">Īsinājumtaustiņš</translation>
+        <translation>Īsinājumtaustiņš</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1075"/>
         <location filename="../preferences.ui" line="1108"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Noklusējums</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1105"/>
         <source>Restore default shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Atjaunot noklusējuma īsinājumtaustiņus</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1129"/>
