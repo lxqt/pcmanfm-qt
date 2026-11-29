@@ -154,7 +154,7 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
     <message>
         <location filename="../bulk-rename.ui" line="107"/>
         <source>Replace with:</source>
-        <translation type="unfinished"></translation>
+        <translation>के बदले:</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="117"/>
@@ -549,7 +549,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="442"/>
         <source>Do not use wallpaper cache</source>
-        <translation type="unfinished"></translation>
+        <translation>वॉलपेपर कैश का उपयोग न करें</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="449"/>
@@ -609,7 +609,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="676"/>
         <source>Do not show file tooltips</source>
-        <translation type="unfinished">फ़ाइल टूलटिप न दिखाएं</translation>
+        <translation>फ़ाइल टूलटिप न दिखाएं</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -964,7 +964,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="423"/>
         <source>Ctrl+Shift+1</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+1</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="431"/>
@@ -974,7 +974,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="434"/>
         <source>Ctrl+Shift+3</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+3</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="442"/>
@@ -984,7 +984,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="445"/>
         <source>Ctrl+Shift+4</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+4</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="453"/>
@@ -994,7 +994,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="456"/>
         <source>Ctrl+Shift+2</source>
-        <translation type="unfinished"></translation>
+        <translation>Ctrl+Shift+2</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="464"/>
@@ -1625,7 +1625,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../application.cpp" line="864"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1885,7 +1885,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="220"/>
         <source>Stop searching</source>
-        <translation type="unfinished"></translation>
+        <translation>ढूँढ़ना बंद करो</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2076"/>
@@ -2004,9 +2004,9 @@ They might be useful if those folders are created again.</source>
     <message numerus="yes">
         <location filename="../tabpage.cpp" line="617"/>
         <source>%n item(s) found</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n आइटम मिला</numerusform>
+            <numerusform>%n आइटम मिले</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -2426,12 +2426,12 @@ A value of -1 means that there is no limit for the file size (the default).</sou
     <message>
         <location filename="../preferences.ui" line="838"/>
         <source>Terminal emulator</source>
-        <translation type="unfinished"></translation>
+        <translation>टर्मिनल एमुलेटर</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="847"/>
         <source>Command:</source>
-        <translation type="unfinished">आदेश :</translation>
+        <translation>कमांड:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="854"/>
