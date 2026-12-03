@@ -16,7 +16,7 @@
     <message>
         <location filename="../about.ui" line="46"/>
         <source>Lightweight file manager</source>
-        <translation>Viegls failu pārvaldnieks</translation>
+        <translation>Viegls datņu pārvaldnieks</translation>
     </message>
     <message>
         <location filename="../about.ui" line="120"/>
@@ -46,7 +46,7 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.</source>
-        <translation>PCManFM-Qt failu pārvaldnieks
+        <translation>PCManFM-Qt datņu pārvaldnieks
 
 Autortiesības (C) 2009 - 2014 洪任諭 (Hong Jen Yee)
 
@@ -293,7 +293,7 @@ Var atstāt tukšu.</translation>
     <message>
         <location filename="../desktopentrydialog.ui" line="150"/>
         <source>Icon to display in file manager, menus, etc.</source>
-        <translation>Ikona, ko rādīt failu pārvaldniekā, izvēlnēs u. c.</translation>
+        <translation>Ikona, ko rādīt datņu pārvaldniekā, izvēlnēs u. c.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="172"/>
@@ -355,7 +355,7 @@ It is needed only when you want to use the created file in the main menu. Otherw
 Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</source>
         <translation>Ar semikolu atdalītas kategorijas, kurās ierakstu rādīt darbvirsmas vides galvenajā izvēlnē (piemēram, ja tas ievietots ~/.local/share/applications).
 
-Tās vajadzīgas tikai tad, ja izveidoto failu vēlaties izmantot galvenajā izvēlnē. Citādi varat atstāt tukšu.
+Tās vajadzīgas tikai tad, ja izveidoto datņu vēlaties izmantot galvenajā izvēlnē. Citādi varat atstāt tukšu.
 
 Piemēri: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</translation>
     </message>
@@ -380,7 +380,7 @@ Piemēri: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-folder.ui" line="36"/>
         <source>Image file</source>
-        <translation>Attēla fails</translation>
+        <translation>Attēla datne</translation>
     </message>
     <message>
         <location filename="../desktop-folder.ui" line="42"/>
@@ -414,7 +414,7 @@ Piemēri: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="408"/>
         <source>Wallpaper image file:</source>
-        <translation>Fona attēla fails:</translation>
+        <translation>Fona attēla datne:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="350"/>
@@ -424,12 +424,12 @@ Piemēri: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="417"/>
         <source>Image file</source>
-        <translation>Attēla fails</translation>
+        <translation>Attēla datne</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="423"/>
         <source>Image file path</source>
-        <translation>Attēla faila ceļš</translation>
+        <translation>Attēla datnes ceļš</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="430"/>
@@ -523,12 +523,12 @@ Vieta tiek rezervēta arī 3 teksta rindām.</translation>
         <source>By default, desktop folders will be opened in PCManFM-Qt if they
 are left clicked, even when it is not the default file manager.</source>
         <translation>Pēc noklusējuma darbvirsmas mapes, noklikšķinot ar peles kreiso pogu,
-tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</translation>
+tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma datņu pārvaldnieks.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="307"/>
         <source>Open desktop folders in default file manager by left clicking</source>
-        <translation>Atvērt darbvirsmas mapes noklusējuma failu pārvaldniekā, noklikšķinot ar peles kreiso pogu</translation>
+        <translation>Atvērt darbvirsmas mapes noklusējuma datņu pārvaldniekā, noklikšķinot ar peles kreiso pogu</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="314"/>
@@ -608,7 +608,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktop-preferences.ui" line="676"/>
         <source>Do not show file tooltips</source>
-        <translation>Nerādīt failu paskaidres</translation>
+        <translation>Nerādīt datņu paskaidres</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -633,7 +633,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktop-preferences.ui" line="646"/>
         <source>Trash</source>
-        <translation>Miskaste</translation>
+        <translation>Atkritne</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="656"/>
@@ -656,12 +656,12 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../shortcuts.ui" line="14"/>
         <source>Hidden Shortcuts</source>
-        <translation>Slēptie īsinājumtaustiņi</translation>
+        <translation>Slēptās saīsnes</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="21"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="26"/>
@@ -800,12 +800,12 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../shortcuts.ui" line="138"/>
         <source>Move file on dropping</source>
-        <translation>Nometot pārvietot failu</translation>
+        <translation>Nometot pārvietot datni</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="146"/>
         <source>Copy file on dropping</source>
-        <translation>Nometot kopēt failu</translation>
+        <translation>Nometot kopēt datni</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="154"/>
@@ -818,12 +818,12 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="14"/>
         <source>File Manager</source>
-        <translation>Failu pārvaldnieks</translation>
+        <translation>Datņu pārvaldnieks</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="80"/>
         <source>Recent F&amp;iles</source>
-        <translation>&amp;Nesenie faili</translation>
+        <translation>&amp;Nesenās datnes</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="141"/>
@@ -928,7 +928,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="381"/>
         <source>&amp;Trash</source>
-        <translation>Mis&amp;kaste</translation>
+        <translation>At&amp;kritne</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="386"/>
@@ -1063,7 +1063,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="543"/>
         <source>&amp;By File Name</source>
-        <translation>Pēc faila &amp;nosaukuma</translation>
+        <translation>Pēc datnes &amp;nosaukuma</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="551"/>
@@ -1083,7 +1083,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="575"/>
         <source>By File &amp;Type</source>
-        <translation>Pēc faila &amp;tipa</translation>
+        <translation>Pēc datnes &amp;tipa</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="583"/>
@@ -1143,7 +1143,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="722"/>
         <source>By File &amp;Size</source>
-        <translation>Pēc faila iz&amp;mēra</translation>
+        <translation>Pēc datnes iz&amp;mēra</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="730"/>
@@ -1168,7 +1168,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="778"/>
         <source>&amp;Blank File</source>
-        <translation>&amp;Tukšs fails</translation>
+        <translation>&amp;Tukša datne</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="865"/>
@@ -1238,7 +1238,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="969"/>
         <source>Hidden &amp;Shortcuts</source>
-        <translation>&amp;Slēptie īsinājumtaustiņi</translation>
+        <translation>&amp;Slēptās saīsnes</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="974"/>
@@ -1420,7 +1420,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="698"/>
         <source>File &amp;Properties</source>
-        <translation>Faila &amp;īpašības</translation>
+        <translation>Datnes &amp;īpašības</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="701"/>
@@ -1465,7 +1465,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="786"/>
         <source>&amp;Find Files</source>
-        <translation>&amp;Meklēt failus</translation>
+        <translation>&amp;Meklēt datnes</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="792"/>
@@ -1475,7 +1475,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../main-win.ui" line="69"/>
         <source>&amp;File</source>
-        <translation>&amp;Fails</translation>
+        <translation>&amp;Datne</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="73"/>
@@ -1572,17 +1572,17 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../application.cpp" line="213"/>
         <source>Open Find Files utility</source>
-        <translation>Atvērt failu meklēšanas rīku</translation>
+        <translation>Atvērt datņu meklēšanas rīku</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="216"/>
         <source>Set desktop wallpaper from image FILE</source>
-        <translation>Iestatīt darbvirsmas fona attēlu no attēla FAILA</translation>
+        <translation>Iestatīt darbvirsmas fona attēlu no attēla DATNES</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="216"/>
         <source>FILE</source>
-        <translation>FAILS</translation>
+        <translation>DATNE</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="219"/>
@@ -1602,12 +1602,12 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../application.cpp" line="225"/>
         <source>Files or directories to open</source>
-        <translation>Atveramie faili vai mapes</translation>
+        <translation>Atveramās datnes vai mapes</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="225"/>
         <source>[FILE1, FILE2,...]</source>
-        <translation>[FAILS1, FAILS2,...]</translation>
+        <translation>[DATNE1, DATNE2,...]</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="669"/>
@@ -1632,7 +1632,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../autorundialog.cpp" line="44"/>
         <source>Open in file manager</source>
-        <translation>Atvērt failu pārvaldniekā</translation>
+        <translation>Atvērt datņu pārvaldniekā</translation>
     </message>
     <message>
         <location filename="../autorundialog.cpp" line="137"/>
@@ -1708,12 +1708,12 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktopentrydialog.cpp" line="91"/>
         <source>Select an executable file</source>
-        <translation>Izvēlieties izpildāmu failu</translation>
+        <translation>Izvēlieties izpildāmu datni</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.cpp" line="99"/>
         <source>Select a file</source>
-        <translation>Izvēlieties failu</translation>
+        <translation>Izvēlieties datni</translation>
     </message>
 </context>
 <context>
@@ -1756,7 +1756,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="285"/>
         <source>Image Files</source>
-        <translation>Attēlu faili</translation>
+        <translation>Attēlu datnes</translation>
     </message>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="327"/>
@@ -1769,21 +1769,21 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktopwindow.cpp" line="345"/>
         <source>Trash (One item)</source>
-        <translation>Miskaste (viens vienums)</translation>
+        <translation>Atkritne (viens vienums)</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktopwindow.cpp" line="348"/>
         <source>Trash (%Ln items)</source>
         <translation>
-            <numerusform>Miskaste (%Ln vienums)</numerusform>
-            <numerusform>Miskaste (vienumi: %Ln)</numerusform>
-            <numerusform>Miskaste (%Ln vienumu)</numerusform>
+            <numerusform>Atkritne (%Ln vienums)</numerusform>
+            <numerusform>Atkritne (vienumi: %Ln)</numerusform>
+            <numerusform>Atkritne (%Ln vienumu)</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="352"/>
         <source>Trash (Empty)</source>
-        <translation>Miskaste (tukša)</translation>
+        <translation>Atkritne (tukša)</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="387"/>
@@ -1809,7 +1809,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
     <message>
         <location filename="../desktopwindow.cpp" line="1088"/>
         <source>Empty Trash</source>
-        <translation>Iztukšot miskasti</translation>
+        <translation>Iztukšot atkritni</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="1154"/>
@@ -1869,7 +1869,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma failu pārvaldnieks.</tra
         <location filename="../mainwindow.cpp" line="175"/>
         <location filename="../mainwindow.cpp" line="2252"/>
         <source>&amp;Move to Trash</source>
-        <translation>&amp;Pārvietot uz miskasti</translation>
+        <translation>&amp;Pārvietot uz atkritni</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="175"/>
@@ -1951,12 +1951,12 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferencesdialog.cpp" line="657"/>
         <source>The typed shortcut was reserved.</source>
-        <translation>Ievadītais īsinājumtaustiņš ir rezervēts.</translation>
+        <translation>Ievadītā saīsne ir rezervēta.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="685"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Brīdinājums: atrasts neviennozīmīgs īsinājumtaustiņš!&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Brīdinājums: atrasta neviennozīmīga saīsne!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -1984,7 +1984,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../tabpage.cpp" line="478"/>
         <source>Trash</source>
-        <translation>Miskaste</translation>
+        <translation>Atkritne</translation>
     </message>
     <message>
         <location filename="../tabpage.cpp" line="484"/>
@@ -2050,15 +2050,15 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../view.cpp" line="59"/>
         <source>Many files</source>
-        <translation>Daudz failu</translation>
+        <translation>Daudz datņu</translation>
     </message>
     <message numerus="yes">
         <location filename="../view.cpp" line="60"/>
         <source>Do you want to open these %1 files?</source>
         <translation>
-            <numerusform>Vai vēlaties atvērt visus šos failus (%1)?</numerusform>
-            <numerusform>Vai vēlaties atvērt visus šos failus (%1)?</numerusform>
-            <numerusform>Vai vēlaties atvērt visus šos failus (%1)?</numerusform>
+            <numerusform>Vai vēlaties atvērt visas šīs datnes (%1)?</numerusform>
+            <numerusform>Vai vēlaties atvērt visas šīs datnes (%1)?</numerusform>
+            <numerusform>Vai vēlaties atvērt visas šīs datnes (%1)?</numerusform>
         </translation>
     </message>
     <message>
@@ -2124,7 +2124,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="227"/>
         <source>Select newly created files</source>
-        <translation>Atlasīt jaunizveidotos failus</translation>
+        <translation>Atlasīt jaunizveidotās datnes</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="301"/>
@@ -2194,7 +2194,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="98"/>
         <source>Open files with single click</source>
-        <translation>Atvērt failus ar vienu klikšķi</translation>
+        <translation>Atvērt datnes ar vienu klikšķi</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="167"/>
@@ -2209,27 +2209,27 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="180"/>
         <source>File Operations</source>
-        <translation>Darbības ar failiem</translation>
+        <translation>Darbības ar datnēm</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="186"/>
         <source>Confirm before deleting files</source>
-        <translation>Apstiprināt pirms failu dzēšanas</translation>
+        <translation>Apstiprināt pirms datņu dzēšanas</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="193"/>
         <source>Move deleted files to Trash instead of erasing from disk</source>
-        <translation>Dzēstos failus pārvietot uz miskasti, nevis izdzēst no diska</translation>
+        <translation>Dzēstās datnes pārvietot uz atkritni, nevis izdzēst no diska</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="656"/>
         <source>Show thumbnails of files</source>
-        <translation>Rādīt failu sīktēlus</translation>
+        <translation>Rādīt datņu sīktēlus</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="663"/>
         <source>Only show thumbnails for local files</source>
-        <translation>Rādīt sīktēlus tikai vietējiem failiem</translation>
+        <translation>Rādīt sīktēlus tikai vietējām datnēm</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="40"/>
@@ -2239,7 +2239,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation>Īsinājumtaustiņi</translation>
+        <translation>Saīsnes</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
@@ -2275,12 +2275,12 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="200"/>
         <source>Erase files on removable media instead of Trash creation</source>
-        <translation>Noņemamos datu nesējos failus izdzēst, nevis veidot miskasti</translation>
+        <translation>Noņemamos datu nesējos datnes izdzēst, nevis veidot atkritni</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="207"/>
         <source>Confirm before moving files into Trash</source>
-        <translation>Apstiprināt pirms failu pārvietošanas uz miskasti</translation>
+        <translation>Apstiprināt pirms datņu pārvietošanas uz atkritni</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="214"/>
@@ -2292,17 +2292,17 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="217"/>
         <source>Launch executable files without prompt</source>
-        <translation>Palaist izpildāmos failus bez jautāšanas</translation>
+        <translation>Palaist izpildāmās datnes bez jautāšanas</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="224"/>
         <source>Renamed files will also be selected</source>
-        <translation>Pārdēvētie faili arī tiks atlasīti</translation>
+        <translation>Pārdēvētās datnes arī tiks atlasītas</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="249"/>
         <source>Number of recent files:</source>
-        <translation>Neseno failu skaits:</translation>
+        <translation>Neseno datņu skaits:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="330"/>
@@ -2330,12 +2330,12 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="407"/>
         <source>Treat backup files as hidden</source>
-        <translation>Uzskatīt dublējuma failus par slēptiem</translation>
+        <translation>Uzskatīt dublējuma datnes par slēptiem</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="427"/>
         <source>Show icons of hidden files shadowed</source>
-        <translation>Rādīt slēpto failu ikonas ēnotas</translation>
+        <translation>Rādīt slēpto datņu ikonas ēnotas</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="464"/>
@@ -2416,12 +2416,12 @@ Parasti tiek atbalstīta lielākā daļa attēlu tipu. Noklusējuma izmēra iero
 A value of -1 means that there is no limit for the file size (the default).</source>
         <translation>Ja pieejami, video, PDF dokumentiem u. c. tiek izmantoti ārējie sīktēlu veidotāji.
 
-Vērtība -1 nozīmē, ka faila izmēram nav ierobežojuma (noklusējums).</translation>
+Vērtība -1 nozīmē, ka datnes izmēram nav ierobežojuma (noklusējums).</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="708"/>
         <source>File size limit for external thumbnailers:</source>
-        <translation>Faila izmēra ierobežojums ārējiem sīktēlu veidotājiem:</translation>
+        <translation>Datnes izmēra ierobežojums ārējiem sīktēlu veidotājiem:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="720"/>
@@ -2443,7 +2443,7 @@ Vērtība -1 nozīmē, ka faila izmēram nav ierobežojuma (noklusējums).</tran
         <source>Example: qterminal
 It is the name of the executable file.</source>
         <translation>Piemērs: qterminal
-Tas ir izpildāmā faila nosaukums.</translation>
+Tas ir izpildāmās datnes nosaukums.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="865"/>
@@ -2505,8 +2505,8 @@ var būt jebkura pielāgotu opciju kopa.</translation>
         <location filename="../preferences.ui" line="1045"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation>Lai mainītu īsinājumtaustiņu, veiciet uz tā dubultklikšķi.
-Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu, izmantojiet modificētājtaustiņu.</translation>
+        <translation>Lai mainītu saīsni, veiciet uz tā dubultklikšķi.
+Lai rediģēšanas režīmā notīrītu saīsni, izmantojiet modificētājtaustiņu.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1065"/>
@@ -2516,7 +2516,7 @@ Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu, izmantojiet modific
     <message>
         <location filename="../preferences.ui" line="1070"/>
         <source>Shortcut</source>
-        <translation>Īsinājumtaustiņš</translation>
+        <translation>Saīsne</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1075"/>
@@ -2527,7 +2527,7 @@ Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu, izmantojiet modific
     <message>
         <location filename="../preferences.ui" line="1105"/>
         <source>Restore default shortcuts</source>
-        <translation>Atjaunot noklusējuma īsinājumtaustiņus</translation>
+        <translation>Atjaunot noklusējuma saīsnes</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1129"/>
@@ -2557,12 +2557,12 @@ Lai rediģēšanas režīmā notīrītu īsinājumtaustiņu, izmantojiet modific
     <message>
         <location filename="../preferences.ui" line="417"/>
         <source>Always show real file names</source>
-        <translation>Vienmēr rādīt īstos failu nosaukumus</translation>
+        <translation>Vienmēr rādīt īstos datņu nosaukumus</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="434"/>
         <source>Do not show file tooltips</source>
-        <translation>Nerādīt failu paskaidres</translation>
+        <translation>Nerādīt datņu paskaidres</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="441"/>
@@ -2664,7 +2664,7 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="247"/>
         <location filename="../bulkrename.cpp" line="288"/>
         <source>Renaming files...</source>
-        <translation>Pārdēvē failus...</translation>
+        <translation>Pārdēvē datnes...</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="185"/>
@@ -2705,14 +2705,14 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="277"/>
         <location filename="../bulkrename.cpp" line="319"/>
         <source>No file could be renamed.</source>
-        <translation>Nevienu failu nevarēja pārdēvēt.</translation>
+        <translation>Nevienu datni nevarēja pārdēvēt.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="224"/>
         <location filename="../bulkrename.cpp" line="281"/>
         <location filename="../bulkrename.cpp" line="323"/>
         <source>Some files could not be renamed.</source>
-        <translation>Dažus failus nevarēja pārdēvēt.</translation>
+        <translation>Dažas datnes nevarēja pārdēvēt.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="234"/>
