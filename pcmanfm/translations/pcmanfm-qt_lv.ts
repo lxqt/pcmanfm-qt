@@ -2330,7 +2330,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="407"/>
         <source>Treat backup files as hidden</source>
-        <translation>Uzskatīt dublējuma datnes par slēptiem</translation>
+        <translation>Uzskatīt dublējuma datnes par slēptām</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="427"/>
