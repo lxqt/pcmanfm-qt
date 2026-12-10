@@ -37,10 +37,6 @@ message(STATUS "Building ${PROJECT_NAME} with Qt ${Qt6Core_VERSION}")
 
 option(UPDATE_TRANSLATIONS "Update source translation translations/*.ts files" OFF)
 
-set(CMAKE_AUTOMOC TRUE)
-set(CMAKE_AUTOUIC ON)
-set(CMAKE_INCLUDE_CURRENT_DIR ON)
-
 add_subdirectory(pcmanfm)
 
 # manpage for pcmanfm-qt
