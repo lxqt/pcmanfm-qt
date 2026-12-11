@@ -2330,7 +2330,7 @@ Tie var noderēt, ja šīs mapes tiks izveidotas no jauna.</translation>
     <message>
         <location filename="../preferences.ui" line="407"/>
         <source>Treat backup files as hidden</source>
-        <translation>Uzskatīt dublējuma datnes par slēptiem</translation>
+        <translation>Uzskatīt dublējuma datnes par slēptām</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="427"/>
@@ -2577,17 +2577,17 @@ Lai rediģēšanas režīmā notīrītu saīsni, izmantojiet modificētājtausti
     <message>
         <location filename="../preferences.ui" line="759"/>
         <source>Auto Mount</source>
-        <translation>Automātiska montēšana</translation>
+        <translation>Automātiska piemontēšana</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="765"/>
         <source>Mount mountable volumes automatically on program startup</source>
-        <translation>Programmas palaišanas laikā automātiski montēt montējamos sējumus</translation>
+        <translation>Programmas palaišanas laikā automātiski piemontēt piemontējamos sējumus</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="772"/>
         <source>Mount removable media automatically when they are inserted</source>
-        <translation>Automātiski montēt noņemamos datu nesējus, kad tie ievietoti</translation>
+        <translation>Automātiski piemontēt noņemamos datu nesējus, kad tie ievietoti</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="779"/>
@@ -2654,7 +2654,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="400"/>
         <source>Use SI decimal prefixes instead of IEC binary prefixes</source>
-        <translation>Izmantot SI decimālos priedēkļus, nevis IEC bināros priedēkļus</translation>
+        <translation>Izmantot SI decimālos prefiksus, nevis IEC bināros prefiksus</translation>
     </message>
 </context>
 <context>
