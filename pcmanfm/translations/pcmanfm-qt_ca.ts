@@ -105,12 +105,12 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA 02110-1301 USA.</trans
     <message>
         <location filename="../autorun.ui" line="46"/>
         <source>Detecting...</source>
-        <translation>S&apos;està detectant...</translation>
+        <translation>Es detecta...</translation>
     </message>
     <message>
         <location filename="../autorun.ui" line="55"/>
         <source>Please select the action you want to perform:</source>
-        <translation>Seleccioneu l&apos;acció que voleu realitzar:</translation>
+        <translation>Seleccioneu l&apos;acció que voleu fer:</translation>
     </message>
 </context>
 <context>
@@ -544,12 +544,12 @@ el gestor de fitxers predeterminat.</translation>
     <message>
         <location filename="../desktop-preferences.ui" line="439"/>
         <source>Cache may reduce the quality of displayed image as a trade-off.</source>
-        <translation type="unfinished"></translation>
+        <translation>La memòria cau pot reduir la qualitat de la imatge mostrada, com a contrapartida.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="442"/>
         <source>Do not use wallpaper cache</source>
-        <translation type="unfinished"></translation>
+        <translation>No usis la memòria cau de fons de pantalla</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="449"/>
@@ -1551,7 +1551,7 @@ el gestor de fitxers predeterminat.</translation>
     <message>
         <location filename="../application.cpp" line="204"/>
         <source>Turn off desktop manager if it&apos;s running</source>
-        <translation>Apaga el gestor d&apos;escriptoris si s&apos;està executant</translation>
+        <translation>Apaga el gestor d&apos;escriptoris si s&apos;executa</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="207"/>
@@ -1626,7 +1626,7 @@ el gestor de fitxers predeterminat.</translation>
         <location filename="../application.cpp" line="864"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1881,12 +1881,12 @@ el gestor de fitxers predeterminat.</translation>
     <message>
         <location filename="../mainwindow.cpp" line="205"/>
         <source>Searching…</source>
-        <translation type="unfinished"></translation>
+        <translation>Se cerca…</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="220"/>
         <source>Stop searching</source>
-        <translation type="unfinished"></translation>
+        <translation>Interromp la cerca</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2076"/>
@@ -1952,12 +1952,12 @@ Pot ser útil si es tornen a crear aquestes carpetes.</translation>
     <message>
         <location filename="../preferencesdialog.cpp" line="657"/>
         <source>The typed shortcut was reserved.</source>
-        <translation type="unfinished"></translation>
+        <translation>La drecera teclejada estava reservada.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="685"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Avís: s&apos;ha detectat una drecera ambigua!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -2005,9 +2005,9 @@ Pot ser útil si es tornen a crear aquestes carpetes.</translation>
     <message numerus="yes">
         <location filename="../tabpage.cpp" line="617"/>
         <source>%n item(s) found</source>
-        <translation type="unfinished">
-            <numerusform></numerusform>
-            <numerusform></numerusform>
+        <translation>
+            <numerusform>%n element trobat</numerusform>
+            <numerusform>%n elements trobats</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -2217,7 +2217,7 @@ Pot ser útil si es tornen a crear aquestes carpetes.</translation>
     <message>
         <location filename="../preferences.ui" line="193"/>
         <source>Move deleted files to Trash instead of erasing from disk</source>
-        <translation>Mou els fitxers suprimits a la &quot;paperera&quot; en lloc d&apos;eliminar-los del disc.</translation>
+        <translation>Mou els fitxers suprimits a la paperera en lloc d&apos;eliminar-los del disc.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="656"/>
@@ -2237,7 +2237,7 @@ Pot ser útil si es tornen a crear aquestes carpetes.</translation>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Dreceres</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
@@ -2487,44 +2487,45 @@ i pot ser qualsevol grup d&apos;opcions personalitzades.</translation>
     <message>
         <location filename="../preferences.ui" line="1005"/>
         <source>Does not work with the detailed list mode</source>
-        <translation type="unfinished"></translation>
+        <translation>No funciona amb el mode de llista detallada</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1008"/>
         <source>Use incremental listing when searching</source>
-        <translation type="unfinished"></translation>
+        <translation>Usa el llistat incremental en fer cerques</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1035"/>
         <source>Filter...</source>
-        <translation type="unfinished"></translation>
+        <translation>Filtra...</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1045"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Feu doble clic en una drecera per canviar-la.
+Useu una tecla modificadora per esborrar una drecera en el mode d&apos;edició.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1065"/>
         <source>Action</source>
-        <translation type="unfinished">Acció</translation>
+        <translation>Acció</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1070"/>
         <source>Shortcut</source>
-        <translation type="unfinished">Drecera</translation>
+        <translation>Drecera</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1075"/>
         <location filename="../preferences.ui" line="1108"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Per defecte</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1105"/>
         <source>Restore default shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Restableix les dreceres predeterminades</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1129"/>
@@ -2661,7 +2662,7 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="247"/>
         <location filename="../bulkrename.cpp" line="288"/>
         <source>Renaming files...</source>
-        <translation>S&apos;està canviant el nom als fitxers...</translation>
+        <translation>Es canvia el nom dels fitxers...</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="185"/>
