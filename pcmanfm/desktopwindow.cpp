@@ -1306,10 +1306,12 @@ void DesktopWindow::removeBottomGap() {
         h = screen->availableGeometry().height();
     }
     else {
-        if(settings.spreadDesktopItems())
+        if(settings.spreadDesktopItems()) {
             h = screen->availableVirtualGeometry().height();
-        else
+        }
+        else {
             h = screen->availableGeometry().height();
+        }
     }
     /************************************************************
      NOTE: Desktop is an area bounded from below while icons snap
@@ -1427,10 +1429,12 @@ QRect DesktopWindow::getWorkArea(QScreen* screen) const {
         workArea = QRect(QPoint(0, 0), screen->availableGeometry().size());
     }
     else {
-        if(static_cast<Application* >(qApp)->settings().spreadDesktopItems())
+        if(static_cast<Application* >(qApp)->settings().spreadDesktopItems()) {
             workArea = screen->availableVirtualGeometry();
-        else
+        }
+        else {
             workArea = screen->availableGeometry();
+        }
     }
     QMargins margins = static_cast<Application* >(qApp)->settings().workAreaMargins();
     // switch between right and left with RTL to use the usual (LTR) calculations later

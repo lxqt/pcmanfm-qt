@@ -84,13 +84,14 @@ DesktopPreferencesDialog::DesktopPreferencesDialog(QWidget* parent, Qt::WindowFl
   ui.wallpaperMode->setCurrentIndex(i);
   int mode = ui.wallpaperMode->itemData(ui.wallpaperMode->currentIndex()).toInt();
 
-  if (mode == DesktopWindow::WallpaperStretch || mode == DesktopWindow::WallpaperCenter
-      || mode == DesktopWindow::WallpaperFit || mode == DesktopWindow::WallpaperZoom) {
+  if(mode == DesktopWindow::WallpaperStretch || mode == DesktopWindow::WallpaperCenter
+     || mode == DesktopWindow::WallpaperFit || mode == DesktopWindow::WallpaperZoom) {
     // Under Wayland, separate desktops are created for avoiding problems.
     ui.perScreenWallpaper->setEnabled(!static_cast<Application*>(qApp)->underWayland());
   }
-  else
+  else {
     ui.perScreenWallpaper->setEnabled(false);
+  }
 
   ui.spreadDesktopItems->setEnabled(!static_cast<Application*>(qApp)->underWayland());
 
