@@ -1299,13 +1299,17 @@ void DesktopWindow::removeBottomGap() {
     if(screen == nullptr) {
         return;
     }
+    Settings& settings = static_cast<Application* >(qApp)->settings();
     int h;
     if(static_cast<Application*>(qApp)->underWayland()) {
         // Under Wayland, separate desktops are created for avoiding problems.
         h = screen->availableGeometry().height();
     }
     else {
-        h = screen->availableVirtualGeometry().height();
+        if(settings.spreadDesktopItems())
+            h = screen->availableVirtualGeometry().height();
+        else
+            h = screen->availableGeometry().height();
     }
     /************************************************************
      NOTE: Desktop is an area bounded from below while icons snap
@@ -1317,7 +1321,6 @@ void DesktopWindow::removeBottomGap() {
     auto itemSize = delegate->itemSize();
     //qDebug() << "delegate:" << delegate->itemSize();
     QSize cellMargins = getMargins();
-    Settings& settings = static_cast<Application* >(qApp)->settings();
     int workAreaHeight = h
                          - settings.workAreaMargins().top()
                          - settings.workAreaMargins().bottom();
@@ -1424,7 +1427,10 @@ QRect DesktopWindow::getWorkArea(QScreen* screen) const {
         workArea = QRect(QPoint(0, 0), screen->availableGeometry().size());
     }
     else {
-        workArea = screen->availableVirtualGeometry();
+        if(static_cast<Application* >(qApp)->settings().spreadDesktopItems())
+            workArea = screen->availableVirtualGeometry();
+        else
+            workArea = screen->availableGeometry();
     }
     QMargins margins = static_cast<Application* >(qApp)->settings().workAreaMargins();
     // switch between right and left with RTL to use the usual (LTR) calculations later

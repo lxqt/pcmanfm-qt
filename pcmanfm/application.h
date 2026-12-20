@@ -137,6 +137,7 @@ protected Q_SLOTS:
     void onScreenDestroyed(QObject* screenObj);
     void onScreenAdded(QScreen* newScreen);
     void onScreenRemoved(QScreen* oldScreen);
+    void onPrimaryScreenChanged(QScreen* pScreen);
     void reloadDesktopsAsNeeded();
 
     void onFindFileAccepted();

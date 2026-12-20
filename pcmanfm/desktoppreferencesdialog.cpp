@@ -92,6 +92,8 @@ DesktopPreferencesDialog::DesktopPreferencesDialog(QWidget* parent, Qt::WindowFl
   else
     ui.perScreenWallpaper->setEnabled(false);
 
+  ui.spreadDesktopItems->setEnabled(!static_cast<Application*>(qApp)->underWayland());
+
   connect(ui.browse, &QPushButton::clicked, this, &DesktopPreferencesDialog::onBrowseClicked);
   qDebug("wallpaper: %s", settings.wallpaper().toUtf8().data());
   ui.imageFile->setText(settings.wallpaper());
@@ -119,6 +121,8 @@ DesktopPreferencesDialog::DesktopPreferencesDialog(QWidget* parent, Qt::WindowFl
   ui.backgroundColor->setColor(settings.desktopBgColor());
   ui.textColor->setColor(settings.desktopFgColor());
   ui.shadowColor->setColor(settings.desktopShadowColor());
+
+  ui.spreadDesktopItems->setChecked(settings.spreadDesktopItems());
 
   const QStringList ds = settings.desktopShortcuts();
   ui.homeBox->setChecked(ds.contains(QLatin1String("Home")));
@@ -205,6 +209,8 @@ void DesktopPreferencesDialog::applySettings()
   settings.setDesktopBgColor(ui.backgroundColor->color());
   settings.setDesktopFgColor(ui.textColor->color());
   settings.setDesktopShadowColor(ui.shadowColor->color());
+
+  settings.setSpreadDesktopItems(ui.spreadDesktopItems->isChecked());
 
   QStringList ds;
   if(ui.homeBox->isChecked()) {
