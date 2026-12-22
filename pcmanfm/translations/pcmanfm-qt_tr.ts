@@ -612,6 +612,11 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
         <translation>Dosya araç ipuçlarını gösterme</translation>
     </message>
     <message>
+        <location filename="../desktop-preferences.ui" line="683"/>
+        <source>Spread desktop items over multiple screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop-preferences.ui" line="508"/>
         <source>Wallpaper folder</source>
         <translation>Duvar kağıdı dizini</translation>
@@ -1611,18 +1616,18 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
         <translation>[DOSYA1, DOSYA2,...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="669"/>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="671"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Error</source>
         <translation>Hata</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Terminal emulator is not set.</source>
         <translation>Uçbirim öykünücüsü ayarlanmadı.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="864"/>
+        <location filename="../application.cpp" line="866"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation type="unfinished"></translation>
@@ -1750,17 +1755,17 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
         <translation>Tüm ekranı doldurmak için resmi yakınlaştır</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="281"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="288"/>
         <source>Select Wallpaper</source>
         <translation>Duvar Kağıdı Seç</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="285"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="292"/>
         <source>Image Files</source>
         <translation>Resim Dosyaları</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="327"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
         <translation>Duvar Kağıdı Klasörünü Seçin</translation>
     </message>
