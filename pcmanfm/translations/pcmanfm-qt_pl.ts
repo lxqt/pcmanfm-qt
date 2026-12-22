@@ -611,6 +611,11 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
         <translation>Nie pokazuj podpowiedzi dotyczących plików</translation>
     </message>
     <message>
+        <location filename="../desktop-preferences.ui" line="683"/>
+        <source>Spread desktop items over multiple screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop-preferences.ui" line="508"/>
         <source>Wallpaper folder</source>
         <translation>Katalog z tapetami pulpitu</translation>
@@ -1610,18 +1615,18 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
         <translation>[PLIK1, PLIK2,...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="669"/>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="671"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Error</source>
         <translation>Błąd</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Terminal emulator is not set.</source>
         <translation>Nie ustawiono emulatora terminala.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="864"/>
+        <location filename="../application.cpp" line="866"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation>%1 › %2</translation>
@@ -1749,17 +1754,17 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
         <translation>Powiększ obraz, aby wypełnił ekran</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="281"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="288"/>
         <source>Select Wallpaper</source>
         <translation>Wybierz tapetę</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="285"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="292"/>
         <source>Image Files</source>
         <translation>Pliki obrazów</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="327"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
         <translation>Wybierz katalog tapety</translation>
     </message>
@@ -2302,7 +2307,7 @@ Mogą się one przydać, jeśli te katalogi zostaną stworzone ponownie.</transl
     <message>
         <location filename="../preferences.ui" line="224"/>
         <source>Renamed files will also be selected</source>
-        <translation>Pliki ze zmienioną nazwą również zostaną wybrane</translation>
+        <translation>Pliki ze zmienioną nazwą również zostaną&#xa0;wybrane</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="234"/>
@@ -2478,7 +2483,7 @@ Wartość -1 oznacza, brak limitu dla rozmiaru pliku (ustawienie domyślne).</tr
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Kliknij dwukrotnie skrót, aby go zmienić.
-Użyj klawisza modyfikującego, aby wyczyścić skrót w trybie edycji.</translation>
+Użyj klawisza modyfikującego, aby wyczyścić skrót w&#xa0;trybie edycji.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1065"/>
@@ -2595,7 +2600,7 @@ It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
         <translation>Przykład: -e
 Można pozostawić puste, jeśli terminal jest już obsługiwany
-lub nie ma takiej opcji; w przeciwnym razie jest wymagane.</translation>
+lub nie ma takiej opcji; w&#xa0;przeciwnym razie jest wymagane.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="884"/>
@@ -2606,7 +2611,7 @@ lub nie ma takiej opcji; w przeciwnym razie jest wymagane.</translation>
         <location filename="../preferences.ui" line="891"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
-        <translation>Opcjonalne, zależy od terminala i może być
+        <translation>Opcjonalne, zależy od terminala i&#xa0;może być
 dowolną grupą niestandardowych opcji.</translation>
     </message>
     <message>

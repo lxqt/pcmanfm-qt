@@ -611,6 +611,11 @@ are left clicked, even when it is not the default file manager.</source>
         <translation>ファイルのツールチップを表示しない</translation>
     </message>
     <message>
+        <location filename="../desktop-preferences.ui" line="683"/>
+        <source>Spread desktop items over multiple screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop-preferences.ui" line="508"/>
         <source>Wallpaper folder</source>
         <translation>壁紙のフォルダー</translation>
@@ -1575,7 +1580,7 @@ are left clicked, even when it is not the default file manager.</source>
         <translation>指定した名前のページで設定ダイアログを開く</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="864"/>
+        <location filename="../application.cpp" line="866"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation>%1 › %2</translation>
@@ -1616,13 +1621,13 @@ are left clicked, even when it is not the default file manager.</source>
         <translation>開くファイルまたはディレクトリ</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="669"/>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="671"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Error</source>
         <translation>エラー</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Terminal emulator is not set.</source>
         <translation>ターミナルエミュレーターが設定されていません。</translation>
     </message>
@@ -1749,17 +1754,17 @@ are left clicked, even when it is not the default file manager.</source>
         <translation>拡大縮小</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="281"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="288"/>
         <source>Select Wallpaper</source>
         <translation>壁紙を選択</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="285"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="292"/>
         <source>Image Files</source>
         <translation>画像ファイル</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="327"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
         <translation>壁紙フォルダーを選択</translation>
     </message>

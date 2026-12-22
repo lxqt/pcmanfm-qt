@@ -612,6 +612,11 @@ jika folder tersebut diklik kiri, walaupun PCManFM-Qt bukan file manager standar
         <translation>Jangan tampilkan tooltip berkas</translation>
     </message>
     <message>
+        <location filename="../desktop-preferences.ui" line="683"/>
+        <source>Spread desktop items over multiple screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop-preferences.ui" line="508"/>
         <source>Wallpaper folder</source>
         <translation>Folder kertas dinding</translation>
@@ -1611,18 +1616,18 @@ jika folder tersebut diklik kiri, walaupun PCManFM-Qt bukan file manager standar
         <translation>[BERKAS1, BERKAS2, ...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="669"/>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="671"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Error</source>
         <translation>Kesalahan</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Terminal emulator is not set.</source>
         <translation>Emulator terminal belum diatur.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="864"/>
+        <location filename="../application.cpp" line="866"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation type="unfinished"></translation>
@@ -1750,17 +1755,17 @@ jika folder tersebut diklik kiri, walaupun PCManFM-Qt bukan file manager standar
         <translation>Perbesar gambar agar sesuai dengan seluruh layar</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="281"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="288"/>
         <source>Select Wallpaper</source>
         <translation>Pilih Kertas Dinding</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="285"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="292"/>
         <source>Image Files</source>
         <translation>Berkas Gambar</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="327"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
         <translation>Pilih Folder Kertas Dinding</translation>
     </message>

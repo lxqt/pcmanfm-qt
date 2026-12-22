@@ -611,6 +611,11 @@ clicadas com o botão esquerdo, mesmo quando não for o gerenciador de arquivos 
         <translation type="unfinished">Não exibir dicas de arquivo</translation>
     </message>
     <message>
+        <location filename="../desktop-preferences.ui" line="683"/>
+        <source>Spread desktop items over multiple screens</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
         <location filename="../desktop-preferences.ui" line="508"/>
         <source>Wallpaper folder</source>
         <translation>Pasta de papel de parede</translation>
@@ -1576,7 +1581,7 @@ clicadas com o botão esquerdo, mesmo quando não for o gerenciador de arquivos 
         <translation>Abrir a caixa de diálogo de preferências na página com o nome especificado</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="864"/>
+        <location filename="../application.cpp" line="866"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation type="unfinished"></translation>
@@ -1617,13 +1622,13 @@ clicadas com o botão esquerdo, mesmo quando não for o gerenciador de arquivos 
         <translation>Arquivos ou pastas para abrir</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="669"/>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="671"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Error</source>
         <translation>Erro</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="674"/>
+        <location filename="../application.cpp" line="676"/>
         <source>Terminal emulator is not set.</source>
         <translation>O emulador de terminal não foi definido.</translation>
     </message>
@@ -1750,17 +1755,17 @@ clicadas com o botão esquerdo, mesmo quando não for o gerenciador de arquivos 
         <translation>Ampliar a imagem para preencher a tela inteira</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="281"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="288"/>
         <source>Select Wallpaper</source>
         <translation>Selecionar papel de parede</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="285"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="292"/>
         <source>Image Files</source>
         <translation>Arquivos de imagem</translation>
     </message>
     <message>
-        <location filename="../desktoppreferencesdialog.cpp" line="327"/>
+        <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
         <translation>Selecionar pasta do papel de parede</translation>
     </message>
