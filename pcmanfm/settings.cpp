@@ -79,6 +79,7 @@ Settings::Settings():
     desktopFgColor_(),
     desktopShadowColor_(),
     desktopIconSize_(48),
+    spreadDesktopItems_(true),
     desktopShowHidden_(false),
     desktopHideItems_(false),
     desktopSortOrder_(Qt::AscendingOrder),
@@ -265,6 +266,7 @@ bool Settings::loadFile(QString filePath) {
         desktopFont_ = QApplication::font();
     }
     desktopIconSize_ = settings.value(QStringLiteral("DesktopIconSize"), 48).toInt();
+    spreadDesktopItems_ = settings.value(QStringLiteral("SpreadDesktopItems"), true).toBool();
     desktopShortcuts_ = settings.value(QStringLiteral("DesktopShortcuts")).toStringList();
     desktopShowHidden_ = settings.value(QStringLiteral("ShowHidden"), false).toBool();
 
@@ -443,6 +445,7 @@ bool Settings::saveFile(QString filePath) {
     settings.setValue(QStringLiteral("ShadowColor"), desktopShadowColor_.name());
     settings.setValue(QStringLiteral("Font"), desktopFont_.toString());
     settings.setValue(QStringLiteral("DesktopIconSize"), desktopIconSize_);
+    settings.setValue(QStringLiteral("SpreadDesktopItems_"), spreadDesktopItems_);
     settings.setValue(QStringLiteral("DesktopShortcuts"), desktopShortcuts_);
     settings.setValue(QStringLiteral("ShowHidden"), desktopShowHidden_);
 

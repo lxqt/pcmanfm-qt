@@ -462,6 +462,7 @@ void Application::desktopManager(bool enabled) {
             }
             connect(this, &QApplication::screenAdded, this, &Application::onScreenAdded);
             connect(this, &QApplication::screenRemoved, this, &Application::onScreenRemoved);
+            connect(this, &QApplication::primaryScreenChanged, this, &Application::onPrimaryScreenChanged);
 
             // NOTE: there are two modes
             // When virtual desktop is used (all screens are combined to form a large virtual desktop),
@@ -499,6 +500,7 @@ void Application::desktopManager(bool enabled) {
             }
             disconnect(this, &QApplication::screenAdded, this, &Application::onScreenAdded);
             disconnect(this, &QApplication::screenRemoved, this, &Application::onScreenRemoved);
+            disconnect(this, &QApplication::primaryScreenChanged, this, &Application::onPrimaryScreenChanged);
             // removeNativeEventFilter(this);
         }
     }
@@ -1109,6 +1111,15 @@ void Application::onScreenRemoved(QScreen* oldScreen) {
                 }
             }
         }
+    }
+}
+
+void Application::onPrimaryScreenChanged(QScreen* /*pScreen*/) {
+    if(underWayland_ || !enableDesktopManager_ || settings_.spreadDesktopItems()) {
+        return;
+    }
+    for(DesktopWindow* desktopWin : std::as_const(desktopWindows_)) {
+        desktopWin->queueRelayout();
     }
 }
 

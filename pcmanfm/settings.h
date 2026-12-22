@@ -392,6 +392,14 @@ public:
         desktopIconSize_ = desktopIconSize;
     }
 
+    bool spreadDesktopItems() const {
+        return spreadDesktopItems_;
+    }
+
+    void setSpreadDesktopItems(bool spreadDesktopItems) {
+        spreadDesktopItems_ = spreadDesktopItems;
+    }
+
     QStringList desktopShortcuts() const {
         return desktopShortcuts_;
     }
@@ -1139,6 +1147,7 @@ private:
     QColor desktopShadowColor_;
     QFont desktopFont_;
     int desktopIconSize_;
+    bool spreadDesktopItems_;
     QStringList desktopShortcuts_;
 
     bool desktopShowHidden_;
