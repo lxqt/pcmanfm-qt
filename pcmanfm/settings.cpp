@@ -445,7 +445,7 @@ bool Settings::saveFile(QString filePath) {
     settings.setValue(QStringLiteral("ShadowColor"), desktopShadowColor_.name());
     settings.setValue(QStringLiteral("Font"), desktopFont_.toString());
     settings.setValue(QStringLiteral("DesktopIconSize"), desktopIconSize_);
-    settings.setValue(QStringLiteral("SpreadDesktopItems_"), spreadDesktopItems_);
+    settings.setValue(QStringLiteral("SpreadDesktopItems"), spreadDesktopItems_);
     settings.setValue(QStringLiteral("DesktopShortcuts"), desktopShortcuts_);
     settings.setValue(QStringLiteral("ShowHidden"), desktopShowHidden_);
 
