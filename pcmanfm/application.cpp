@@ -1111,6 +1111,13 @@ void Application::onScreenRemoved(QScreen* oldScreen) {
                 }
             }
         }
+        if(!underWayland_) {
+            // Make sure that the layout is updated, because qApp->screenRemoved() is
+            // emitted too soon (see Qt -> QWindowSystemInterface::handleScreenRemoved).
+            for(DesktopWindow* desktopWin : std::as_const(desktopWindows_)) {
+                desktopWin->queueRelayout();
+            }
+        }
     }
 }
 
