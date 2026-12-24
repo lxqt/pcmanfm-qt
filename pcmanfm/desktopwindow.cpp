@@ -197,6 +197,12 @@ DesktopWindow::DesktopWindow(int screenNum, const QString& screenName):
     shortcut = addShortcut(QStringLiteral("actionBulkRename")); // bulk rename
     connect(shortcut, &QShortcut::activated, this, &DesktopWindow::onBulkRenameActivated);
 
+    shortcut = addShortcut(QStringLiteral("actionNewBlankFile")); // new file
+    connect(shortcut, &QShortcut::activated, this, &DesktopWindow::onNewFileActivated);
+
+    shortcut = addShortcut(QStringLiteral("actionNewFolder")); // new folder
+    connect(shortcut, &QShortcut::activated, this, &DesktopWindow::onNewFolderActivated);
+
     shortcut = addShortcut(QStringLiteral("actionFileProperties")); // properties
     connect(shortcut, &QShortcut::activated, this, &DesktopWindow::onFilePropertiesActivated);
     shortcut = new QShortcut(QKeySequence(Qt::ALT | Qt::Key_Enter), this); // properties
@@ -1783,6 +1789,24 @@ void DesktopWindow::onBulkRenameActivated() {
         return;
     }
     BulkRenamer(selectedFiles(), this);
+}
+
+void DesktopWindow::onNewFileActivated() {
+    if(desktopHideItems_) {
+        return;
+    }
+    if(auto dirPath = path()) {
+        Fm::createFileOrFolder(Fm::CreateNewTextFile, dirPath, nullptr, this);
+    }
+}
+
+void DesktopWindow::onNewFolderActivated() {
+    if(desktopHideItems_) {
+        return;
+    }
+    if(auto dirPath = path()) {
+        Fm::createFileOrFolder(Fm::CreateNewFolder, dirPath, nullptr, this);
+    }
 }
 
 void DesktopWindow::onFilePropertiesActivated() {

@@ -138,6 +138,8 @@ protected Q_SLOTS:
     void onPasteActivated();
     void onRenameActivated();
     void onBulkRenameActivated();
+    void onNewFileActivated();
+    void onNewFolderActivated();
     void onDeleteActivated();
     void onFilePropertiesActivated();
 
