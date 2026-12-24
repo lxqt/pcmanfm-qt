@@ -36,6 +36,7 @@
 #include <QWindow>
 #include <QFileSystemWatcher>
 #include <QMenu>
+#include <QRegularExpression>
 
 #include <algorithm>
 
@@ -844,6 +845,12 @@ DesktopWindow* Application::createDesktopWindow(int screenNum, const QString& sc
     return window;
 }
 
+// "Copy(&C)" (used by CJK and some other translations) and "&Copy" both become "Copy"
+static QString removeMnemonic(QString text) {
+    static const QRegularExpression suffix(QStringLiteral("\\s*[(（]\\s*&[^&\\s]\\s*[)）]"));
+    return text.remove(suffix).remove(QLatin1Char('&'));
+}
+
 const QHash<QString, Application::ShortcutDescription>& Application::defaultShortcuts() {
     if(defaultShortcuts_.isEmpty()) {
         // read the defaults from a pristine UI because Preferences may be shown without any window
@@ -859,11 +866,11 @@ const QHash<QString, Application::ShortcutDescription>& Application::defaultShor
                 continue;
             }
             // prefix the text with the title of the menu, e.g., "Create New › Folder"
-            QString text = action->text().remove(QLatin1Char('&'));
+            QString text = removeMnemonic(action->text());
             for(const auto object : objects) {
                 if(auto menu = qobject_cast<QMenu*>(object)) {
                     //: The text of an action in the shortcut editor; %1 is a menu title and %2 an action text
-                    text = tr("%1 › %2").arg(menu->title().remove(QLatin1Char('&')), text);
+                    text = tr("%1 › %2").arg(removeMnemonic(menu->title()), text);
                     break;
                 }
             }
