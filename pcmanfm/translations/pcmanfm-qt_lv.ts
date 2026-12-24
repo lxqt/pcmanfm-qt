@@ -613,7 +613,7 @@ tiek atvērtas PCManFM-Qt, pat ja tas nav noklusējuma datņu pārvaldnieks.</tr
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Izvietot darbvirsmas vienumus vairākos ekrānos</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>

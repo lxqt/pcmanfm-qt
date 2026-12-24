@@ -613,7 +613,7 @@ sinistro anche se non è il gestore file predefinito.</translation>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Distribuire gli elementi del desktop su più schermi</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
