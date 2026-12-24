@@ -613,7 +613,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>デスクトップのアイテムを複数の画面にまたがって配置する</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>

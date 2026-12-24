@@ -613,7 +613,7 @@ vänsterklickas, även när den inte är standard filhanterare.</translation>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Sprid ut skrivbordsobjekt över flera skärmar</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
