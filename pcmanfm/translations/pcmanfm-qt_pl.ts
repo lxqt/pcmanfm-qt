@@ -1527,106 +1527,106 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
 <context>
     <name>PCManFM::Application</name>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>Name of configuration profile</source>
         <translation>Nazwa profilu konfiguracji</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>PROFILE</source>
         <translation>PROFIL</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="195"/>
+        <location filename="../application.cpp" line="196"/>
         <source>Run PCManFM-Qt as a daemon</source>
         <translation>Uruchom PCManFM-Qt jako daemon</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="198"/>
+        <location filename="../application.cpp" line="199"/>
         <source>Quit PCManFM-Qt</source>
         <translation>Wyjdź z PCManFM-Qt</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="201"/>
+        <location filename="../application.cpp" line="202"/>
         <source>Launch desktop manager</source>
         <translation>Uruchom menedżera pulpitu</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="204"/>
+        <location filename="../application.cpp" line="205"/>
         <source>Turn off desktop manager if it&apos;s running</source>
         <translation>Wyłądż menedżera pulpitu jeżeli jest uruchomiony</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
+        <location filename="../application.cpp" line="208"/>
         <source>Open desktop preference dialog on the page with the specified name</source>
         <translation>Otwórz okno preferencji pulpitu na stronie o określonej nazwie</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="222"/>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="223"/>
+        <location filename="../application.cpp" line="223"/>
         <source>NAME</source>
         <translation>NAZWA</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="210"/>
+        <location filename="../application.cpp" line="211"/>
         <source>Open new window</source>
         <translation>Otwórz nowe okno</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="213"/>
+        <location filename="../application.cpp" line="214"/>
         <source>Open Find Files utility</source>
         <translation>Otwórz narzędzie wyszukiwania</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>Set desktop wallpaper from image FILE</source>
         <translation>Ustaw tapetę pulpitu z PLIKU obrazu</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>FILE</source>
         <translation>PLIK</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>MODE</source>
         <translation>TRYB</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>Set mode of desktop wallpaper. MODE=(%1)</source>
         <translation>Ustaw tryb tapety pulpitu. TRYB=(%1)</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="223"/>
         <source>Open Preferences dialog on the page with the specified name</source>
         <translation>Otwórz okno preferencji na stronie o określonej nazwie</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>Files or directories to open</source>
         <translation>Pliki lub katalogi do otwarcia</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>[FILE1, FILE2,...]</source>
         <translation>[PLIK1, PLIK2,...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="671"/>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="672"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Error</source>
         <translation>Błąd</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Terminal emulator is not set.</source>
         <translation>Nie ustawiono emulatora terminala.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="866"/>
+        <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation>%1 › %2</translation>
@@ -1772,12 +1772,12 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
 <context>
     <name>PCManFM::DesktopWindow</name>
     <message>
-        <location filename="../desktopwindow.cpp" line="345"/>
+        <location filename="../desktopwindow.cpp" line="351"/>
         <source>Trash (One item)</source>
         <translation>Kosz (jeden element)</translation>
     </message>
     <message numerus="yes">
-        <location filename="../desktopwindow.cpp" line="348"/>
+        <location filename="../desktopwindow.cpp" line="354"/>
         <source>Trash (%Ln items)</source>
         <translation>
             <numerusform>Kosz (%Ln element)</numerusform>
@@ -1786,48 +1786,48 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
         </translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="352"/>
+        <location filename="../desktopwindow.cpp" line="358"/>
         <source>Trash (Empty)</source>
         <translation>Kosz (pusty)</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="387"/>
+        <location filename="../desktopwindow.cpp" line="393"/>
         <source>Computer</source>
         <translation>Komputer</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="401"/>
+        <location filename="../desktopwindow.cpp" line="407"/>
         <source>Network</source>
         <translation>Sieć</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1074"/>
+        <location filename="../desktopwindow.cpp" line="1080"/>
         <source>Open</source>
         <translation>Otwórz</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1080"/>
-        <location filename="../desktopwindow.cpp" line="1120"/>
+        <location filename="../desktopwindow.cpp" line="1086"/>
+        <location filename="../desktopwindow.cpp" line="1126"/>
         <source>Stic&amp;k to Current Position</source>
         <translation>Przyp&amp;nij do aktualnej pozycji</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1088"/>
+        <location filename="../desktopwindow.cpp" line="1094"/>
         <source>Empty Trash</source>
         <translation>Opróżnij kosz</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1154"/>
+        <location filename="../desktopwindow.cpp" line="1160"/>
         <source>Hide Desktop Items</source>
         <translation>Ukryj ikony pulpitu</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1160"/>
+        <location filename="../desktopwindow.cpp" line="1166"/>
         <source>Create Launcher</source>
         <translation>Utwórz aktywator</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1163"/>
+        <location filename="../desktopwindow.cpp" line="1169"/>
         <source>Desktop Preferences</source>
         <translation>Ustawienia pulpitu</translation>
     </message>
@@ -1944,22 +1944,22 @@ Mogą się one przydać, jeśli te katalogi zostaną stworzone ponownie.</transl
         <translation>Lista szczegółowa</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="377"/>
+        <location filename="../preferencesdialog.cpp" line="378"/>
         <source>Remove if added by user</source>
         <translation>Usuń, jeśli dodano przez użytkownika</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="401"/>
+        <location filename="../preferencesdialog.cpp" line="402"/>
         <source>Open user-defined list</source>
         <translation>Otwórz listę zdefiniowaną przez użytkownika</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="657"/>
+        <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
         <translation>Wpisany skrót został zarezerwowany.</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="685"/>
+        <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
         <translation>&lt;b&gt;Ostrzeżenie: wykryto niejednoznaczny skrót!&lt;/b&gt;</translation>
     </message>
@@ -2307,7 +2307,7 @@ Mogą się one przydać, jeśli te katalogi zostaną stworzone ponownie.</transl
     <message>
         <location filename="../preferences.ui" line="224"/>
         <source>Renamed files will also be selected</source>
-        <translation>Pliki ze zmienioną nazwą również zostaną wybrane</translation>
+        <translation>Pliki ze zmienioną nazwą również zostaną&#xa0;wybrane</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="234"/>
@@ -2449,65 +2449,77 @@ Wartość -1 oznacza, brak limitu dla rozmiaru pliku (ustawienie domyślne).</tr
         <translation>Brak limitu</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="969"/>
+        <location filename="../preferences.ui" line="739"/>
+        <source>Disable this if folders are opened slowly inside network mounts.
+
+Open folders should be reloaded after changing this.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="744"/>
+        <source>Show custom folder icons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="981"/>
         <source>Search</source>
         <translation>Wyszukaj</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="984"/>
+        <location filename="../preferences.ui" line="996"/>
         <source>Maximum search history:</source>
         <translation>Maksymalna przechowywana historia wyszukiwania:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="998"/>
+        <location filename="../preferences.ui" line="1010"/>
         <source>Clear search history</source>
         <translation>Wyczyść historię wyszukiwania</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1005"/>
+        <location filename="../preferences.ui" line="1017"/>
         <source>Does not work with the detailed list mode</source>
         <translation>Nie działa w trybie listy szczegółowej</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1008"/>
+        <location filename="../preferences.ui" line="1020"/>
         <source>Use incremental listing when searching</source>
         <translation>Użyj listy przyrostowej podczas wyszukiwania</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1035"/>
+        <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
         <translation>Filtr...</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1045"/>
+        <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Kliknij dwukrotnie skrót, aby go zmienić.
-Użyj klawisza modyfikującego, aby wyczyścić skrót w trybie edycji.</translation>
+Użyj klawisza modyfikującego, aby wyczyścić skrót w&#xa0;trybie edycji.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1065"/>
+        <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
         <translation>Czynność</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1070"/>
+        <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
         <translation>Skrót</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1075"/>
-        <location filename="../preferences.ui" line="1108"/>
+        <location filename="../preferences.ui" line="1087"/>
+        <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
         <translation>Domyślne</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1105"/>
+        <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
         <translation>Przywróć domyślne skróty</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1129"/>
+        <location filename="../preferences.ui" line="1141"/>
         <source>Application restart is needed for changes to take effect.</source>
         <translation>Aby uzyskać efekt, musisz uruchomić ponownie program.</translation>
     </message>
@@ -2537,122 +2549,122 @@ Użyj klawisza modyfikującego, aby wyczyścić skrót w trybie edycji.</transl
         <translation>Wymaga programu ffmpegthumbnailer</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="759"/>
+        <location filename="../preferences.ui" line="771"/>
         <source>Auto Mount</source>
         <translation>Automatyczne montowanie</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="765"/>
+        <location filename="../preferences.ui" line="777"/>
         <source>Mount mountable volumes automatically on program startup</source>
         <translation>Montuj nośniki wymienne podczas uruchamiania programu</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="772"/>
+        <location filename="../preferences.ui" line="784"/>
         <source>Mount removable media automatically when they are inserted</source>
         <translation>Montuj nośniki wymienne po ich wsunięciu</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="779"/>
+        <location filename="../preferences.ui" line="791"/>
         <source>Show available options for removable media when they are inserted</source>
         <translation>Wyświetlaj możliwe czynności po wsunięciu nośnika wymiennego</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="789"/>
+        <location filename="../preferences.ui" line="801"/>
         <source>When removable medium unmounted:</source>
         <translation>Działania po odmontowaniu nośnika wymiennego:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="795"/>
+        <location filename="../preferences.ui" line="807"/>
         <source>Close &amp;tab containing removable medium</source>
         <translation>Zamknij &amp;kartę nośnika wymiennego</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="802"/>
+        <location filename="../preferences.ui" line="814"/>
         <source>Chan&amp;ge folder in the tab to home folder</source>
         <translation>Zmień katalog karty na katalog domowy</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="838"/>
+        <location filename="../preferences.ui" line="850"/>
         <source>Terminal emulator</source>
         <translation>Emulator terminala</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="847"/>
+        <location filename="../preferences.ui" line="859"/>
         <source>Command:</source>
         <translation>Polecenie:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="854"/>
+        <location filename="../preferences.ui" line="866"/>
         <source>Example: qterminal
 It is the name of the executable file.</source>
         <translation>Przykład: qterminal
 To nazwa pliku wykonywalnego.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="865"/>
+        <location filename="../preferences.ui" line="877"/>
         <source>Execution option:</source>
         <translation>Opcja wykonania:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="872"/>
+        <location filename="../preferences.ui" line="884"/>
         <source>Example: -e
 It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
         <translation>Przykład: -e
 Można pozostawić puste, jeśli terminal jest już obsługiwany
-lub nie ma takiej opcji; w przeciwnym razie jest wymagane.</translation>
+lub nie ma takiej opcji; w&#xa0;przeciwnym razie jest wymagane.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="884"/>
+        <location filename="../preferences.ui" line="896"/>
         <source>Custom option(s):</source>
         <translation>Opcje niestandardowe:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="891"/>
+        <location filename="../preferences.ui" line="903"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
-        <translation>Opcjonalne, zależy od terminala i może być
+        <translation>Opcjonalne, zależy od terminala i&#xa0;może być
 dowolną grupą niestandardowych opcji.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="905"/>
+        <location filename="../preferences.ui" line="917"/>
         <source>Switch &amp;user command:</source>
         <translation>Polecenie przełączania &amp;użytkownika:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="915"/>
+        <location filename="../preferences.ui" line="927"/>
         <source>Example:
 lxsudo dbus-run-session -- %s</source>
         <translation>Przykład:
 lxsudo dbus-run-session -- %s</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="923"/>
+        <location filename="../preferences.ui" line="935"/>
         <source>Archiver in&amp;tegration:</source>
         <translation>Menedżer &amp;archiwów:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="939"/>
+        <location filename="../preferences.ui" line="951"/>
         <source>Templates</source>
         <translation>Szablony</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="945"/>
+        <location filename="../preferences.ui" line="957"/>
         <source>Show only user defined templates in menu</source>
         <translation>Pokazuj w menu tylko szablony zdefiniowane przez użytkownika</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="952"/>
+        <location filename="../preferences.ui" line="964"/>
         <source>Show only one template for each MIME type</source>
         <translation>Pokazuj tylko jeden szablon dla każdego typu MIME</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="959"/>
+        <location filename="../preferences.ui" line="971"/>
         <source>Run default application after creation from template</source>
         <translation>Uruchom domyślny program po utworzeniu pliku z szablonu</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="829"/>
+        <location filename="../preferences.ui" line="841"/>
         <source>Programs</source>
         <translation>Programy</translation>
     </message>
