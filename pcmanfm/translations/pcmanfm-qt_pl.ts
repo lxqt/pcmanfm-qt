@@ -613,7 +613,7 @@ są klikane lewym przyciskiem, nawet jeśli nie jest to domyślny menedżer plik
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Rozmieść elementy pulpitu na wielu ekranach</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -2307,7 +2307,7 @@ Mogą się one przydać, jeśli te katalogi zostaną stworzone ponownie.</transl
     <message>
         <location filename="../preferences.ui" line="224"/>
         <source>Renamed files will also be selected</source>
-        <translation>Pliki ze zmienioną nazwą również zostaną&#xa0;wybrane</translation>
+        <translation>Pliki ze zmienioną nazwą również zostaną wybrane</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="234"/>
@@ -2483,7 +2483,7 @@ Wartość -1 oznacza, brak limitu dla rozmiaru pliku (ustawienie domyślne).</tr
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Kliknij dwukrotnie skrót, aby go zmienić.
-Użyj klawisza modyfikującego, aby wyczyścić skrót w&#xa0;trybie edycji.</translation>
+Użyj klawisza modyfikującego, aby wyczyścić skrót w trybie edycji.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1065"/>
@@ -2600,7 +2600,7 @@ It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
         <translation>Przykład: -e
 Można pozostawić puste, jeśli terminal jest już obsługiwany
-lub nie ma takiej opcji; w&#xa0;przeciwnym razie jest wymagane.</translation>
+lub nie ma takiej opcji; w przeciwnym razie jest wymagane.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="884"/>
@@ -2611,7 +2611,7 @@ lub nie ma takiej opcji; w&#xa0;przeciwnym razie jest wymagane.</translation>
         <location filename="../preferences.ui" line="891"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
-        <translation>Opcjonalne, zależy od terminala i&#xa0;może być
+        <translation>Opcjonalne, zależy od terminala i może być
 dowolną grupą niestandardowych opcji.</translation>
     </message>
     <message>
