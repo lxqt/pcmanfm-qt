@@ -1528,106 +1528,106 @@ numatytoji failų tvarkytuvė.</translation>
 <context>
     <name>PCManFM::Application</name>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>Name of configuration profile</source>
         <translation>Konfigūracijos profilio pavadinimas</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>PROFILE</source>
         <translation>PROFILIS</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="195"/>
+        <location filename="../application.cpp" line="196"/>
         <source>Run PCManFM-Qt as a daemon</source>
         <translation>Paleisti PCManFM-Qt kaip tarnybą</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="198"/>
+        <location filename="../application.cpp" line="199"/>
         <source>Quit PCManFM-Qt</source>
         <translation>Išeiti iš PCManFM-Qt</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="201"/>
+        <location filename="../application.cpp" line="202"/>
         <source>Launch desktop manager</source>
         <translation>Paleisti darbalaukio tvarkytuvę</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="204"/>
+        <location filename="../application.cpp" line="205"/>
         <source>Turn off desktop manager if it&apos;s running</source>
         <translation>Išjungti darbalaukio tvarkytuvę, jeigu ji yra vykdoma</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
+        <location filename="../application.cpp" line="208"/>
         <source>Open desktop preference dialog on the page with the specified name</source>
         <translation>Atverti darbalaukio nuostatų dialogą nurodyto pavadinimo puslapyje</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="222"/>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="223"/>
+        <location filename="../application.cpp" line="223"/>
         <source>NAME</source>
         <translation>PAVADINIMAS</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="210"/>
+        <location filename="../application.cpp" line="211"/>
         <source>Open new window</source>
         <translation>Atverti naują langą</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="213"/>
+        <location filename="../application.cpp" line="214"/>
         <source>Open Find Files utility</source>
         <translation>Atverti failų paieškos paslaugų programą</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>Set desktop wallpaper from image FILE</source>
         <translation>Nustatyti darbalaukio foną iš paveikslo FAILO</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>FILE</source>
         <translation>FAILAS</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>MODE</source>
         <translation>VEIKSENA</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>Set mode of desktop wallpaper. MODE=(%1)</source>
         <translation>Nustatyti darbalaukio fono veikseną. VEIKSENA=(%1)</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="223"/>
         <source>Open Preferences dialog on the page with the specified name</source>
         <translation>Atverti nuostatų dialogą nurodyto pavadinimo puslapyje</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>Files or directories to open</source>
         <translation>Failai ar katalogai, kuriuos atverti</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>[FILE1, FILE2,...]</source>
         <translation>[FAILAS1, FAILAS2,...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="671"/>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="672"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Error</source>
         <translation>Klaida</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Terminal emulator is not set.</source>
         <translation>Terminalo emuliatorius nėra nustatytas.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="866"/>
+        <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation type="unfinished"></translation>
@@ -1773,12 +1773,12 @@ numatytoji failų tvarkytuvė.</translation>
 <context>
     <name>PCManFM::DesktopWindow</name>
     <message>
-        <location filename="../desktopwindow.cpp" line="345"/>
+        <location filename="../desktopwindow.cpp" line="351"/>
         <source>Trash (One item)</source>
         <translation>Šiukšlinė (Vienas elementas)</translation>
     </message>
     <message numerus="yes">
-        <location filename="../desktopwindow.cpp" line="348"/>
+        <location filename="../desktopwindow.cpp" line="354"/>
         <source>Trash (%Ln items)</source>
         <translation>
             <numerusform>Šiukšlinė (%Ln elementas)</numerusform>
@@ -1787,48 +1787,48 @@ numatytoji failų tvarkytuvė.</translation>
         </translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="352"/>
+        <location filename="../desktopwindow.cpp" line="358"/>
         <source>Trash (Empty)</source>
         <translation>Šiukšlinė (Tuščia)</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="387"/>
+        <location filename="../desktopwindow.cpp" line="393"/>
         <source>Computer</source>
         <translation>Kompiuteris</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="401"/>
+        <location filename="../desktopwindow.cpp" line="407"/>
         <source>Network</source>
         <translation>Tinklas</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1074"/>
+        <location filename="../desktopwindow.cpp" line="1080"/>
         <source>Open</source>
         <translation>Atverti</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1080"/>
-        <location filename="../desktopwindow.cpp" line="1120"/>
+        <location filename="../desktopwindow.cpp" line="1086"/>
+        <location filename="../desktopwindow.cpp" line="1126"/>
         <source>Stic&amp;k to Current Position</source>
         <translation>Pritvirtinti prie esamos &amp;vietos</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1088"/>
+        <location filename="../desktopwindow.cpp" line="1094"/>
         <source>Empty Trash</source>
         <translation>Išvalyti šiukšlinę</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1154"/>
+        <location filename="../desktopwindow.cpp" line="1160"/>
         <source>Hide Desktop Items</source>
         <translation>Slėpti darbalaukio elementus</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1160"/>
+        <location filename="../desktopwindow.cpp" line="1166"/>
         <source>Create Launcher</source>
         <translation>Sukurti paleidyklę</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1163"/>
+        <location filename="../desktopwindow.cpp" line="1169"/>
         <source>Desktop Preferences</source>
         <translation>Darbalaukio nuostatos</translation>
     </message>
@@ -1945,22 +1945,22 @@ Jie gali praversti tuo atveju, jeigu aplankai bus sukurti iš naujo.</translatio
         <translation>Išsamaus sąrašo rodinys</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="377"/>
+        <location filename="../preferencesdialog.cpp" line="378"/>
         <source>Remove if added by user</source>
         <translation>Šalinti, jei pridėjo naudotojas</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="401"/>
+        <location filename="../preferencesdialog.cpp" line="402"/>
         <source>Open user-defined list</source>
         <translation>Atverti naudotojo apibrėžtą sąrašą</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="657"/>
+        <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="685"/>
+        <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
         <translation type="unfinished"></translation>
     </message>
@@ -2436,29 +2436,41 @@ Reikšmė -1 reiškia, kad failų dydžiui nėra jokio apribojimo (pagal numatym
         <translation>Jokios ribos</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="838"/>
+        <location filename="../preferences.ui" line="739"/>
+        <source>Disable this if folders are opened slowly inside network mounts.
+
+Open folders should be reloaded after changing this.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="744"/>
+        <source>Show custom folder icons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="850"/>
         <source>Terminal emulator</source>
         <translation>Terminalo emuliatorius</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="847"/>
+        <location filename="../preferences.ui" line="859"/>
         <source>Command:</source>
         <translation>Komanda:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="854"/>
+        <location filename="../preferences.ui" line="866"/>
         <source>Example: qterminal
 It is the name of the executable file.</source>
         <translation>Pavyzdys: qterminal
 Tai yra vykdomojo failo pavadinimas.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="865"/>
+        <location filename="../preferences.ui" line="877"/>
         <source>Execution option:</source>
         <translation>Vykdymo parinktis:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="872"/>
+        <location filename="../preferences.ui" line="884"/>
         <source>Example: -e
 It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
@@ -2467,76 +2479,76 @@ Gali būti palikta tuščia, jei terminalas jau yra palaikomas
 arba neturi tokios parinkties; priešingu atveju yra būtina.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="884"/>
+        <location filename="../preferences.ui" line="896"/>
         <source>Custom option(s):</source>
         <translation>Tinkinta parinktis(-ys):</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="891"/>
+        <location filename="../preferences.ui" line="903"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
         <translation>Tai yra nebūtina, priklauso nuo terminalo
 ir gali būti bet kokia tinkintų parinkčių grupė.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="969"/>
+        <location filename="../preferences.ui" line="981"/>
         <source>Search</source>
         <translation>Paieška</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="984"/>
+        <location filename="../preferences.ui" line="996"/>
         <source>Maximum search history:</source>
         <translation>Daugiausia paieškos istorijos įrašų:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="998"/>
+        <location filename="../preferences.ui" line="1010"/>
         <source>Clear search history</source>
         <translation>Išvalyti paieškos istoriją</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1005"/>
+        <location filename="../preferences.ui" line="1017"/>
         <source>Does not work with the detailed list mode</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1008"/>
+        <location filename="../preferences.ui" line="1020"/>
         <source>Use incremental listing when searching</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1035"/>
+        <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1045"/>
+        <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1065"/>
+        <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
         <translation type="unfinished">Veiksmas</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1070"/>
+        <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
         <translation type="unfinished">Spartusis klavišas</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1075"/>
-        <location filename="../preferences.ui" line="1108"/>
+        <location filename="../preferences.ui" line="1087"/>
+        <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1105"/>
+        <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
         <translation type="unfinished"></translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1129"/>
+        <location filename="../preferences.ui" line="1141"/>
         <source>Application restart is needed for changes to take effect.</source>
         <translation>Tam, kad įsigaliotų pakeitimai, reikia paleisti programą iš naujo.</translation>
     </message>
@@ -2581,79 +2593,79 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Reikalauja ffmpegthumbnailer</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="759"/>
+        <location filename="../preferences.ui" line="771"/>
         <source>Auto Mount</source>
         <translation>Automatinis prijungimas</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="765"/>
+        <location filename="../preferences.ui" line="777"/>
         <source>Mount mountable volumes automatically on program startup</source>
         <translation>Paleidus programą, automatiškai prijungti prieinamus tomus</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="772"/>
+        <location filename="../preferences.ui" line="784"/>
         <source>Mount removable media automatically when they are inserted</source>
         <translation>Automatiškai prijungti keičiamąsias laikmenas, kai jos yra įdedamos</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="779"/>
+        <location filename="../preferences.ui" line="791"/>
         <source>Show available options for removable media when they are inserted</source>
         <translation>Įdėjus keičiamąją laikmeną, rodyti prieinamas parinktis</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="789"/>
+        <location filename="../preferences.ui" line="801"/>
         <source>When removable medium unmounted:</source>
         <translation>Atjungus keičiamąją laikmeną:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="795"/>
+        <location filename="../preferences.ui" line="807"/>
         <source>Close &amp;tab containing removable medium</source>
         <translation>Užverti keičiamosios laikmenos kor&amp;telę</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="802"/>
+        <location filename="../preferences.ui" line="814"/>
         <source>Chan&amp;ge folder in the tab to home folder</source>
         <translation>Pakeisti aplanką kortelėje į &amp;Namų aplanką</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="829"/>
+        <location filename="../preferences.ui" line="841"/>
         <source>Programs</source>
         <translation>Programos</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="905"/>
+        <location filename="../preferences.ui" line="917"/>
         <source>Switch &amp;user command:</source>
         <translation>Na&amp;udotojo perjungimo komanda:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="915"/>
+        <location filename="../preferences.ui" line="927"/>
         <source>Example:
 lxsudo dbus-run-session -- %s</source>
         <translation>Pavyzdys:
 lxsudo dbus-run-session -- %s</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="923"/>
+        <location filename="../preferences.ui" line="935"/>
         <source>Archiver in&amp;tegration:</source>
         <translation>Archyvavimo programos in&amp;tegracija:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="939"/>
+        <location filename="../preferences.ui" line="951"/>
         <source>Templates</source>
         <translation>Šablonai</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="945"/>
+        <location filename="../preferences.ui" line="957"/>
         <source>Show only user defined templates in menu</source>
         <translation>Meniu rodyti tik naudotojo apibrėžtus šablonus</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="952"/>
+        <location filename="../preferences.ui" line="964"/>
         <source>Show only one template for each MIME type</source>
         <translation>Kiekvienam MIME tipui rodyti tik po vieną šabloną</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="959"/>
+        <location filename="../preferences.ui" line="971"/>
         <source>Run default application after creation from template</source>
         <translation>Sukūrus šabloną, paleisti numatytąją programą</translation>
     </message>

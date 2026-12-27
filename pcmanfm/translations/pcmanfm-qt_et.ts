@@ -1527,106 +1527,106 @@ PCManFM-Qt rakendusega ka siis, kui ta pole vaikimisi failihaldur.</translation>
 <context>
     <name>PCManFM::Application</name>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>Name of configuration profile</source>
         <translation>Seadistusprofiili nimi</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="192"/>
+        <location filename="../application.cpp" line="193"/>
         <source>PROFILE</source>
         <translation>PROFIIL</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="195"/>
+        <location filename="../application.cpp" line="196"/>
         <source>Run PCManFM-Qt as a daemon</source>
         <translation>Käivita PCManFM-Qt taustarakendusena</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="198"/>
+        <location filename="../application.cpp" line="199"/>
         <source>Quit PCManFM-Qt</source>
         <translation>Välju PCManFM-Qt rakendusest</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="201"/>
+        <location filename="../application.cpp" line="202"/>
         <source>Launch desktop manager</source>
         <translation>Käivita töölauahaldur</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="204"/>
+        <location filename="../application.cpp" line="205"/>
         <source>Turn off desktop manager if it&apos;s running</source>
         <translation>Kui see töötab, lülita töölauahaldur välja</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
+        <location filename="../application.cpp" line="208"/>
         <source>Open desktop preference dialog on the page with the specified name</source>
         <translation>Ava määratud nimega lehel töölaua eelistuste aken</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="207"/>
-        <location filename="../application.cpp" line="222"/>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="208"/>
+        <location filename="../application.cpp" line="223"/>
+        <location filename="../application.cpp" line="223"/>
         <source>NAME</source>
         <translation>NIMI</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="210"/>
+        <location filename="../application.cpp" line="211"/>
         <source>Open new window</source>
         <translation>Ava uues aknas</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="213"/>
+        <location filename="../application.cpp" line="214"/>
         <source>Open Find Files utility</source>
         <translation>Ava failiotsing</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>Set desktop wallpaper from image FILE</source>
         <translation>Määra taustapildiks pildifail</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="216"/>
+        <location filename="../application.cpp" line="217"/>
         <source>FILE</source>
         <translation>FAIL</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>MODE</source>
         <translation>REŽIIM</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="219"/>
+        <location filename="../application.cpp" line="220"/>
         <source>Set mode of desktop wallpaper. MODE=(%1)</source>
         <translation>Määra taustapildi režiim. REŽIIM=(%1)</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="222"/>
+        <location filename="../application.cpp" line="223"/>
         <source>Open Preferences dialog on the page with the specified name</source>
         <translation>Ava määratud nimega lehel eelistuste aken</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>Files or directories to open</source>
         <translation>Avatavad failid või kaustad</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="225"/>
+        <location filename="../application.cpp" line="226"/>
         <source>[FILE1, FILE2,...]</source>
         <translation>[FAIL1, FAIL2,...]</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="671"/>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="672"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Error</source>
         <translation>Viga</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="676"/>
+        <location filename="../application.cpp" line="677"/>
         <source>Terminal emulator is not set.</source>
         <translation>Terminalimulaatorit pole määratud.</translation>
     </message>
     <message>
-        <location filename="../application.cpp" line="866"/>
+        <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
         <translation>%1 › %2</translation>
@@ -1772,12 +1772,12 @@ PCManFM-Qt rakendusega ka siis, kui ta pole vaikimisi failihaldur.</translation>
 <context>
     <name>PCManFM::DesktopWindow</name>
     <message>
-        <location filename="../desktopwindow.cpp" line="345"/>
+        <location filename="../desktopwindow.cpp" line="351"/>
         <source>Trash (One item)</source>
         <translation>Prügikast (üks objekt)</translation>
     </message>
     <message numerus="yes">
-        <location filename="../desktopwindow.cpp" line="348"/>
+        <location filename="../desktopwindow.cpp" line="354"/>
         <source>Trash (%Ln items)</source>
         <translation>
             <numerusform>Prügikast (% Ln objekt)</numerusform>
@@ -1785,48 +1785,48 @@ PCManFM-Qt rakendusega ka siis, kui ta pole vaikimisi failihaldur.</translation>
         </translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="352"/>
+        <location filename="../desktopwindow.cpp" line="358"/>
         <source>Trash (Empty)</source>
         <translation>Prügikast (tühi)</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="387"/>
+        <location filename="../desktopwindow.cpp" line="393"/>
         <source>Computer</source>
         <translation>Arvuti</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="401"/>
+        <location filename="../desktopwindow.cpp" line="407"/>
         <source>Network</source>
         <translation>Võrk</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1074"/>
+        <location filename="../desktopwindow.cpp" line="1080"/>
         <source>Open</source>
         <translation>Ava</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1080"/>
-        <location filename="../desktopwindow.cpp" line="1120"/>
+        <location filename="../desktopwindow.cpp" line="1086"/>
+        <location filename="../desktopwindow.cpp" line="1126"/>
         <source>Stic&amp;k to Current Position</source>
         <translation>Jäta&amp; praegusele asukohale</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1088"/>
+        <location filename="../desktopwindow.cpp" line="1094"/>
         <source>Empty Trash</source>
         <translation>Tühjenda prügikast</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1154"/>
+        <location filename="../desktopwindow.cpp" line="1160"/>
         <source>Hide Desktop Items</source>
         <translation>Peida töölauakirjed</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1160"/>
+        <location filename="../desktopwindow.cpp" line="1166"/>
         <source>Create Launcher</source>
         <translation>Loo käivitaja</translation>
     </message>
     <message>
-        <location filename="../desktopwindow.cpp" line="1163"/>
+        <location filename="../desktopwindow.cpp" line="1169"/>
         <source>Desktop Preferences</source>
         <translation>Töölaua eelistused</translation>
     </message>
@@ -1943,22 +1943,22 @@ Kui need kaustad hiljem uuesti tekivad, siis võib-olla pole mõtet seda teha.</
         <translation>Üksikasjalik loend</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="377"/>
+        <location filename="../preferencesdialog.cpp" line="378"/>
         <source>Remove if added by user</source>
         <translation>Kui kasutaja on selle lisanud, siis eemalda</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="401"/>
+        <location filename="../preferencesdialog.cpp" line="402"/>
         <source>Open user-defined list</source>
         <translation>Ava kasutaja poolt loodud loend</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="657"/>
+        <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
         <translation>Sisestatud kiirklahv on reserveeritud muude tegevuste jaoks.</translation>
     </message>
     <message>
-        <location filename="../preferencesdialog.cpp" line="685"/>
+        <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
         <translation>&lt;b&gt;Hoiatus: Tuvastasin mitmetähendusliku kiirklahvi!&lt;/b&gt;</translation>
     </message>
@@ -2427,29 +2427,41 @@ Väärtus -1 tähendab, et failisuuruse piir puudub (see on ka vaikimisi väärt
         <translation>Piir puudub</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="838"/>
+        <location filename="../preferences.ui" line="739"/>
+        <source>Disable this if folders are opened slowly inside network mounts.
+
+Open folders should be reloaded after changing this.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="744"/>
+        <source>Show custom folder icons</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../preferences.ui" line="850"/>
         <source>Terminal emulator</source>
         <translation>Terminaliemulaator</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="847"/>
+        <location filename="../preferences.ui" line="859"/>
         <source>Command:</source>
         <translation>Käsk:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="854"/>
+        <location filename="../preferences.ui" line="866"/>
         <source>Example: qterminal
 It is the name of the executable file.</source>
         <translation>Näide: qterminal
 See on käivitatava faili nimi.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="865"/>
+        <location filename="../preferences.ui" line="877"/>
         <source>Execution option:</source>
         <translation>Käivituse lisavalikud:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="872"/>
+        <location filename="../preferences.ui" line="884"/>
         <source>Example: -e
 It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
@@ -2458,77 +2470,77 @@ Kui terminal on juba toetatud või selline valik puudub,
 siis võib ta jääda tühjaks. Muul puhul nõutav.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="884"/>
+        <location filename="../preferences.ui" line="896"/>
         <source>Custom option(s):</source>
         <translation>Sinu täiendav(ad) tingimus(ed):</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="891"/>
+        <location filename="../preferences.ui" line="903"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
         <translation>See pole kohustuslik, sõltub termnali tüübist,
 ja siin võib olla erisuguseid sinu soovitud tingimusi.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="969"/>
+        <location filename="../preferences.ui" line="981"/>
         <source>Search</source>
         <translation>Otsing</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="984"/>
+        <location filename="../preferences.ui" line="996"/>
         <source>Maximum search history:</source>
         <translation>Kirjeid otsinguajaloos:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="998"/>
+        <location filename="../preferences.ui" line="1010"/>
         <source>Clear search history</source>
         <translation>Kustuta otsinguajalugu</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1005"/>
+        <location filename="../preferences.ui" line="1017"/>
         <source>Does not work with the detailed list mode</source>
         <translation>See ei toimi üksikasjalikus loendivaates</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1008"/>
+        <location filename="../preferences.ui" line="1020"/>
         <source>Use incremental listing when searching</source>
         <translation>Kasuta otsimisel järkjärgulist loendivaatet</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1035"/>
+        <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
         <translation>Filtrteeri...</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1045"/>
+        <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Muutmiseks klõpsa kiirklahvi.
 Muutmisvaates kasuta kiirklahvi eelmaldamiseks muuteklahvi.</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1065"/>
+        <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
         <translation>Tegevus</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1070"/>
+        <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
         <translation>Kiirklahv</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1075"/>
-        <location filename="../preferences.ui" line="1108"/>
+        <location filename="../preferences.ui" line="1087"/>
+        <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
         <translation>Vaikimisi</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1105"/>
+        <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
         <translation>Taasta vaikimisi kiirklahvid</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="1129"/>
+        <location filename="../preferences.ui" line="1141"/>
         <source>Application restart is needed for changes to take effect.</source>
         <translation>Selle muudatuse jõustamiseks pead rakenduse uuesti käivitama.</translation>
     </message>
@@ -2573,79 +2585,79 @@ Muutmisvaates kasuta kiirklahvi eelmaldamiseks muuteklahvi.</translation>
         <translation>Vajalik on ffmpegthumbnailer</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="759"/>
+        <location filename="../preferences.ui" line="771"/>
         <source>Auto Mount</source>
         <translation>Automaatne haakimine</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="765"/>
+        <location filename="../preferences.ui" line="777"/>
         <source>Mount mountable volumes automatically on program startup</source>
         <translation>Haagi seadmed automaatselt programmi käivitumisel</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="772"/>
+        <location filename="../preferences.ui" line="784"/>
         <source>Mount removable media automatically when they are inserted</source>
         <translation>Haagi eemaldatavad andmekandjad automaatselt ühendamisel masinaga</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="779"/>
+        <location filename="../preferences.ui" line="791"/>
         <source>Show available options for removable media when they are inserted</source>
         <translation>Kuva eemaldatava andmekandja ühendamisel saadaolevad valikud automaatselt</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="789"/>
+        <location filename="../preferences.ui" line="801"/>
         <source>When removable medium unmounted:</source>
         <translation>Kui eemaldatav andmekandja on lahti ühendatud:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="795"/>
+        <location filename="../preferences.ui" line="807"/>
         <source>Close &amp;tab containing removable medium</source>
         <translation>Sulge eemaldatavat kandjat sisaldav &amp;kaart</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="802"/>
+        <location filename="../preferences.ui" line="814"/>
         <source>Chan&amp;ge folder in the tab to home folder</source>
         <translation>Muud&amp;a kaardil olev kaust kodukaustaks</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="829"/>
+        <location filename="../preferences.ui" line="841"/>
         <source>Programs</source>
         <translation>Programmid</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="905"/>
+        <location filename="../preferences.ui" line="917"/>
         <source>Switch &amp;user command:</source>
         <translation>&amp;Kasutaja vahetamise käsk:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="915"/>
+        <location filename="../preferences.ui" line="927"/>
         <source>Example:
 lxsudo dbus-run-session -- %s</source>
         <translation>Näide:
 lxsudo dbus-run-session -- %s</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="923"/>
+        <location filename="../preferences.ui" line="935"/>
         <source>Archiver in&amp;tegration:</source>
         <translation>Pakkija in&amp;tegreerimine:</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="939"/>
+        <location filename="../preferences.ui" line="951"/>
         <source>Templates</source>
         <translation>Mallid</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="945"/>
+        <location filename="../preferences.ui" line="957"/>
         <source>Show only user defined templates in menu</source>
         <translation>Kuva menüüs ainult kasutaja määratud mallid</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="952"/>
+        <location filename="../preferences.ui" line="964"/>
         <source>Show only one template for each MIME type</source>
         <translation>Kuva iga MIME tüübi kohta ainult ühte malli</translation>
     </message>
     <message>
-        <location filename="../preferences.ui" line="959"/>
+        <location filename="../preferences.ui" line="971"/>
         <source>Run default application after creation from template</source>
         <translation>Mallist loomise järel käivita vaikimisi rakendus</translation>
     </message>
