@@ -26,6 +26,7 @@
 #include <libfm-qt6/foldermodel.h>
 #include "desktopwindow.h"
 #include <libfm-qt6/sidepane.h>
+#include <libfm-qt6/core/fileinfo.h>
 #include <libfm-qt6/core/thumbnailjob.h>
 #include <libfm-qt6/core/archiver.h>
 #include <libfm-qt6/core/legacy/fm-config.h>
@@ -871,6 +872,14 @@ public:
 
     bool thumbnailLocalFilesOnly() const {
         return Fm::ThumbnailJob::localFilesOnly();
+    }
+
+    bool customFolderIcons() const {
+        return Fm::FileInfo::customFolderIcons();
+    }
+
+    void setCustomFolderIcons(bool value) {
+        Fm::FileInfo::setCustomFolderIcons(value);
     }
 
     int maxThumbnailFileSize() const {
