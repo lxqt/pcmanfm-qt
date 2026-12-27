@@ -733,6 +733,18 @@ A value of -1 means that there is no limit for the file size (the default).</str
               </property>
              </widget>
             </item>
+            <item row="4" column="0" colspan="2">
+             <widget class="QCheckBox" name="customFolderIcons">
+              <property name="toolTip">
+               <string>Disable this if folders are opened slowly inside network mounts.
+
+Open folders should be reloaded after changing this.</string>
+              </property>
+              <property name="text">
+               <string>Show custom folder icons</string>
+              </property>
+             </widget>
+            </item>
            </layout>
           </widget>
          </item>

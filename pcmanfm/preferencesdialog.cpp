@@ -320,6 +320,7 @@ void PreferencesDialog::initBehaviorPage(Settings& settings) {
 void PreferencesDialog::initThumbnailPage(Settings& settings) {
     ui.showThumbnails->setChecked(settings.showThumbnails());
     ui.thumbnailLocal->setChecked(settings.thumbnailLocalFilesOnly());
+    ui.customFolderIcons->setChecked(settings.customFolderIcons());
 
     // the max. thumbnail size spinboxes are in MiB
     double m = settings.maxThumbnailFileSize();
@@ -505,6 +506,7 @@ void PreferencesDialog::applyBehaviorPage(Settings& settings) {
 void PreferencesDialog::applyThumbnailPage(Settings& settings) {
     settings.setShowThumbnails(ui.showThumbnails->isChecked());
     settings.setThumbnailLocalFilesOnly(ui.thumbnailLocal->isChecked());
+    settings.setCustomFolderIcons(ui.customFolderIcons->isChecked());
     // the max. thumbnail size spinboxes are in MiB
     settings.setMaxThumbnailFileSize(std::round(ui.maxThumbnailFileSize->value() * 1024));
     int m = ui.maxExternalThumbnailFileSize->value();
