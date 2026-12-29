@@ -614,7 +614,7 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Masaüstü ögelerini birden fazla ekrana dağıtın</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>

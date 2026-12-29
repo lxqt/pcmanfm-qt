@@ -611,7 +611,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Разпределяне на елементи от работния плот върху множество екрани</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -2429,12 +2429,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Деактивирайте това, ако папките се отварят бавно при мрежово монтиране.
+
+Отворените папки трябва да се презаредят след, като промените това.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Показване на персонализирани икони на папките</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>

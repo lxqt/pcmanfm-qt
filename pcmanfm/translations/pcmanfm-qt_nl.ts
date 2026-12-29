@@ -2002,7 +2002,7 @@ Ze kunnen van pas komen als u ze opnieuw aanmaakt.</translation>
     <message>
         <location filename="../tabpage.cpp" line="590"/>
         <source>Free space: %1 (Total: %2)</source>
-        <translation>Vrije ruimte: %1 (totaal&#xa0;: %2)</translation>
+        <translation>Vrije ruimte: %1 (totaal : %2)</translation>
     </message>
     <message numerus="yes">
         <location filename="../tabpage.cpp" line="617"/>
@@ -2431,12 +2431,14 @@ Een waarde van -1 betekent dat er geen beperking is (standaard).</translation>
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Schakel uit als mappen op netwerkschijven traag openen.
+
+Herlaad alle openstaande mappen om deze instelling toe te passen.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Aangepaste mappictogrammen tonen</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>

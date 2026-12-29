@@ -2432,12 +2432,14 @@ Värdet 1 betyder att det inte finns en begränsad storlek (förval).</translati
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Inaktivera detta om mappar öppnas långsamt på nätverksmonteringar.
+
+Öppna mappar bör läsas in på nytt efter att detta har ändrats.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Visa anpassade mappikoner</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>

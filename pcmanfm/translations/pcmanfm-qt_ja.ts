@@ -2441,12 +2441,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>ネットワークマウント内でフォルダーの開く速度が遅い場合は、これを無効にしてください。
+
+これを変更した後は、開いているフォルダーを再読み込みする必要があります。</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>カスタムフォルダーアイコンを表示する</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="981"/>
