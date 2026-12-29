@@ -50,21 +50,20 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
 
 Πνευματικά δικαιώματα (C) 2009 - 2014 洪任諭 (Hong Jen Yee)
 
-Αυτό το πρόγραμμα είναι ένα ελεύθερο λογισμικό· επιτρέπεται
-η αναδιανομή ή/και η τροποποίησή του υπό τους όρους της άδειας
-GNU Γενική Άδεια Χρήσης όπως έχουν δημοσιευθεί από το
-«Free Software Foundation», είτε την έκδοση 2 αυτής της άδειας
-ή (σύμφωνα με την επιλογή σας) οποιαδήποτε μεταγενέστερη έκδοση.
+Αυτό το πρόγραμμα είναι ελεύθερο λογισμικό. Μπορείτε να το αναδιανείμετε
+ή/και να το τροποποιήσετε υπό τους όρους της Γενικής Άδειας Δημόσιας
+Χρήσης GNU, όπως δημοσιεύτηκε από το Free Software Foundation,
+είτε σύμφωνα με την έκδοση 2 της άδειας είτε, κατ&apos; επιλογή σας,
+σύμφωνα με οποιαδήποτε μεταγενέστερη έκδοση.
 
-Αυτό το πρόγραμμα διανέμεται με την ελπίδα πως θα είναι χρήσιμο,
-αλλά ΧΩΡΙΣ ΚΑΜΙΑ ΕΓΓΥΗΣΗ, χωρίς ακόμη και την υπονοούμενη εγγύηση
+Αυτό το πρόγραμμα διανέμεται με την ελπίδα ότι θα είναι χρήσιμο,
+αλλά ΧΩΡΙΣ ΚΑΜΙΑ ΕΓΓΥΗΣΗ, ούτε καν τη σιωπηρή εγγύηση
 ΕΜΠΟΡΕΥΣΙΜΟΤΗΤΑΣ ή ΚΑΤΑΛΛΗΛΟΤΗΤΑΣ ΓΙΑ ΣΥΓΚΕΚΡΙΜΕΝΟ ΣΚΟΠΟ.
-Δείτε την GNU Γενική Άδεια Χρήσης για περισσότερες λεπτομέρειες.
+Για περισσότερες λεπτομέρειες, δείτε τη Γενική Άδεια Δημόσιας Χρήσης GNU.
 
-Θα πρέπει να έχετε παραλάβει ένα αντίγραφο της GNU Γενικής Άδειας Χρήσης
+Θα πρέπει να έχετε λάβει ένα αντίγραφο της Γενικής Άδειας Δημόσιας Χρήσης GNU
 μαζί με αυτό το πρόγραμμα. Αν όχι, γράψτε στο Free Software
-Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301,
-USA.</translation>
+Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.</translation>
     </message>
     <message>
         <location filename="../about.ui" line="111"/>
@@ -130,12 +129,12 @@ USA.</translation>
     <message>
         <location filename="../bulk-rename.ui" line="36"/>
         <source># will be replaced by numbers starting with:</source>
-        <translation># θα αντικατασταθεί από αριθμούς ξεκινώντας με:</translation>
+        <translation>Το σύμβολο # θα αντικατασταθεί από διαδοχικούς αριθμούς με αρχική τιμή:</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="68"/>
         <source>Pad numbers with zero if possible</source>
-        <translation>Συμπληρώστε τους αριθμούς με μηδενικά αν είναι εφικτό</translation>
+        <translation>Συμπλήρωση των αριθμών με αρχικά μηδενικά, αν είναι δυνατόν</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="75"/>
@@ -246,7 +245,7 @@ USA.</translation>
     <message>
         <location filename="../desktopentrydialog.ui" line="44"/>
         <source>Specific name of this launcher.</source>
-        <translation>Ειδικό όνομα του εκκινητή.</translation>
+        <translation>Ειδικό όνομα του εκτελεστή.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="57"/>
@@ -311,7 +310,7 @@ It can be left empty.</source>
     <message>
         <location filename="../desktopentrydialog.ui" line="185"/>
         <source>Whether the launched program should run in a terminal window.</source>
-        <translation>Αν το εκκινημένο πρόγραμμα θα πρέπει να εκτελείται σε παράθυρο τερματικού.</translation>
+        <translation>Αν το πρόγραμμα θα πρέπει να εκτελείται σε παράθυρο τερματικού.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="189"/>
@@ -331,7 +330,7 @@ It can be left empty.</source>
     <message>
         <location filename="../desktopentrydialog.ui" line="209"/>
         <source>Whether this is a link or executes a command.</source>
-        <translation>Αν πρόκειται για έναν σύνδεσμο ή την εκτέλεση μιας εντολής.</translation>
+        <translation>Αν η καταχώρηση είναι σύνδεσμος ή εκτελεί μια εντολή.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="213"/>
@@ -355,9 +354,9 @@ It can be left empty.</source>
 It is needed only when you want to use the created file in the main menu. Otherwise, you could leave it empty.
 
 Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</source>
-        <translation>Κατηγορίες διαχωρισμένες με κόμμα στις οποίες στην καταχώρηση θα πρέπει να υποδεικνύεται αν χρησιμοποιείται από το κύριο μενού του γραφικού περιβάλλοντος (π.χ., όταν βρίσκεται στο ~/.local/share/applications).
+        <translation>Κατηγορίες διαχωρισμένες με ελληνικό ερωτηματικό (;), στις οποίες θα εμφανίζεται η καταχώρηση αν χρησιμοποιείται από το κύριο μενού του περιβάλλοντος εργασίας (π.χ. όταν το αρχείο βρίσκεται στο ~/.local/share/applications).
 
-Αυτό χρειάζεται μόνο όταν θέλετε να χρησιμοποιήσετε το δημιουργημένο αρχείο στο κύριο μενού. Διαφορετικά, μπορείτε να το αφήσετε κενό.
+Συμπληρώστε αυτό το πεδίο μόνο αν θέλετε να χρησιμοποιήσετε το αρχείο που δημιουργείτε στο κύριο μενού. Διαφορετικά, μπορείτε να το αφήσετε κενό.
 
 Παραδείγματα: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</translation>
     </message>
@@ -451,7 +450,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="49"/>
         <source>Label Text</source>
-        <translation>Ετικέτα κειμένου</translation>
+        <translation>Κείμενο ετικέτας</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="113"/>
@@ -471,7 +470,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="87"/>
         <source>Select text color:</source>
-        <translation>Επιλογή του χρώματος κειμένου:</translation>
+        <translation>Επιλέξτε το χρώμα του κειμένου:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="136"/>
@@ -481,7 +480,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="145"/>
         <source>Minimum item margins:</source>
-        <translation>Ελάχιστο περιθώριο αντικειμένων:</translation>
+        <translation>Ελάχιστα περιθώρια αντικειμένων:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="152"/>
@@ -508,7 +507,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
         <source>1 px by default.
 A space is also reserved for 3 lines of text.</source>
         <translation>1 εικ εξ ορισμού.
-Επίσης δεσμεύεται μια θέση για 3 γραμμές κειμένου.</translation>
+Δεσμεύεται επίσης χώρος για 3 γραμμές κειμένου.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="192"/>
@@ -524,7 +523,8 @@ A space is also reserved for 3 lines of text.</source>
         <location filename="../desktop-preferences.ui" line="303"/>
         <source>By default, desktop folders will be opened in PCManFM-Qt if they
 are left clicked, even when it is not the default file manager.</source>
-        <translation>Εξ ορισμού, οι φάκελοι της επιφάνειας εργασίας ανοίγονται στο PCManFM-Qt όταν χρησιμοποιηθεί το αριστερό κλικ, ακόμα και αν δεν είναι ο προκαθορισμένος διαχειριστής αρχείων.</translation>
+        <translation>Εξ ορισμού, με αριστερό κλικ οι φάκελοι της επιφάνειας εργασίας ανοίγουν στο PCManFM-Qt,
+ακόμη κι αν δεν είναι ο προκαθορισμένος διαχειριστής αρχείων.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="307"/>
@@ -544,7 +544,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="439"/>
         <source>Cache may reduce the quality of displayed image as a trade-off.</source>
-        <translation>Η χρήση της κρυφής μνήμης ενδέχεται να έχει ως τίμημα τη μείωση της ποιότητας της εμφανιζόμενης εικόνας.</translation>
+        <translation>Η χρήση της κρυφής μνήμης ενδέχεται να μειώσει την ποιότητα της εικόνας που εμφανίζεται.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="442"/>
@@ -559,7 +559,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="456"/>
         <source>Individual wallpaper for each monitor</source>
-        <translation>Μεμονωμένη ταπετσαρία για κάθε οθόνη</translation>
+        <translation>Ξεχωριστή ταπετσαρία για κάθε οθόνη</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="483"/>
@@ -574,7 +574,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="501"/>
         <source>Wallpaper image folder:</source>
-        <translation>Φάκελος εικόνας ταπετσαρίας:</translation>
+        <translation>Φάκελος εικόνων ταπετσαρίας:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="515"/>
@@ -624,7 +624,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="597"/>
         <source>Randomize the slide show</source>
-        <translation>Τυχαιοποίηση των διαφανειών</translation>
+        <translation>Προβολή των εικόνων με τυχαία σειρά</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="630"/>
@@ -654,7 +654,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="624"/>
         <source>Advanced</source>
-        <translation>Προηγμένο</translation>
+        <translation>Προηγμένα</translation>
     </message>
 </context>
 <context>
@@ -682,7 +682,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="34"/>
         <source>Focus view, clear filter bar</source>
-        <translation>Εστίαση προβολής, εκκαθάριση φίλτρου γραμμής</translation>
+        <translation>Εστίαση στην προβολή και εκκαθάριση της γραμμής φίλτρου</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="39"/>
@@ -703,7 +703,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../shortcuts.ui" line="50"/>
         <location filename="../shortcuts.ui" line="58"/>
         <source>Focus path entry</source>
-        <translation>Εστίαση στην καταχώρηση διαδρομής</translation>
+        <translation>Εστίαση στο πεδίο διαδρομής</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="55"/>
@@ -786,7 +786,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="130"/>
         <source>Paste into transient filter bar</source>
-        <translation>Επικόλληση στην προσωρινή ράβδο φίλτρου</translation>
+        <translation>Επικόλληση στην προσωρινή γραμμή φίλτρου</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="135"/>
@@ -849,7 +849,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="291"/>
         <source>Go Up</source>
-        <translation>Μετάβαση&#xa0;πάνω</translation>
+        <translation>Μετάβαση πάνω</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="294"/>
@@ -954,7 +954,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="420"/>
         <source>&amp;Icon View</source>
-        <translation>&amp;Εικονιδία</translation>
+        <translation>&amp;Εικονίδια</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="423"/>
@@ -974,7 +974,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="442"/>
         <source>&amp;Detailed List</source>
-        <translation>&amp;Λεπτομερής λίστα</translation>
+        <translation>Ανα&amp;λυτική</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="445"/>
@@ -984,7 +984,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="453"/>
         <source>&amp;Thumbnail View</source>
-        <translation>&amp;Εικόνες επισκόπησης</translation>
+        <translation>Ε&amp;πισκόπηση</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="456"/>
@@ -1154,7 +1154,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="754"/>
         <source>Open Tab in &amp;Root Instance</source>
-        <translation>Άνοιγμα καρτέλας σε στιγμιότυπο &amp;Root</translation>
+        <translation>Άνοιγμα καρτέλας σε παράθυρο με δικαιώματα &amp;root</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="767"/>
@@ -1174,7 +1174,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="908"/>
         <source>&amp;Show/Focus Filter Bar</source>
-        <translation>&amp;Εμφάνιση/Εστίαση της γραμμής φίλτρου</translation>
+        <translation>Εμ&amp;φάνιση της γραμμής φίλτρου ή εστίαση σε αυτή</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="911"/>
@@ -1416,7 +1416,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="698"/>
         <source>File &amp;Properties</source>
-        <translation>Αρχεία και ι&amp;διότητες</translation>
+        <translation>Ι&amp;διότητες αρχείου</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="701"/>
@@ -1530,7 +1530,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="193"/>
         <source>Name of configuration profile</source>
-        <translation>Όνομα διαμόρφωσης του προφίλ</translation>
+        <translation>Όνομα προφίλ διαμόρφωσης</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="193"/>
@@ -1545,7 +1545,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="199"/>
         <source>Quit PCManFM-Qt</source>
-        <translation>Έξοδος του PCManFM-Qt</translation>
+        <translation>Έξοδος από το PCManFM-Qt</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="202"/>
@@ -1638,7 +1638,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../autorundialog.cpp" line="44"/>
         <source>Open in file manager</source>
-        <translation>Άνοιγμα στο διαχειριστή αρχείων</translation>
+        <translation>Άνοιγμα στον διαχειριστή αρχείων</translation>
     </message>
     <message>
         <location filename="../autorundialog.cpp" line="137"/>
@@ -1737,7 +1737,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="57"/>
         <source>Stretch to fit the screen</source>
-        <translation>Τέντωμα για πλήρωση της οθόνης</translation>
+        <translation>Προσαρμογή στην οθόνη με διατήρηση των αναλογιών</translation>
     </message>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="58"/>
@@ -1767,7 +1767,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="334"/>
         <source>Select Wallpaper Folder</source>
-        <translation>Επιλογή φακέλου ταπετσαρίας</translation>
+        <translation>Επιλογή φακέλου ταπετσαριών</translation>
     </message>
 </context>
 <context>
@@ -1809,7 +1809,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../desktopwindow.cpp" line="1086"/>
         <location filename="../desktopwindow.cpp" line="1126"/>
         <source>Stic&amp;k to Current Position</source>
-        <translation>&amp;Παραμονή στην τρέχουσα θέση</translation>
+        <translation>&amp;Καρφίτσωμα στην τρέχουσα θέση</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="1094"/>
@@ -1829,7 +1829,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktopwindow.cpp" line="1169"/>
         <source>Desktop Preferences</source>
-        <translation>Ιδιότητες της επιφάνειας εργασίας</translation>
+        <translation>Προτιμήσεις της επιφάνειας εργασίας</translation>
     </message>
 </context>
 <context>
@@ -1853,17 +1853,17 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="142"/>
         <source>Root Instance</source>
-        <translation>Στιγμιότυπο Root</translation>
+        <translation>Εκτέλεση ως root</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="806"/>
         <source>Hide menu bar</source>
-        <translation>Απόκρυψη της γραμμή μενού</translation>
+        <translation>Απόκρυψη της γραμμής μενού</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="807"/>
         <source>This will hide the menu bar completely, use Ctrl+M to show it again.</source>
-        <translation>Αυτό θα καταχωνιάσει τη γραμμή μενού. Μπορείτε να την αποκαλύψετε πάλι με τον συνδυασμό πλήκτρων Ctrl+M.</translation>
+        <translation>Η γραμμή μενού θα κρυφτεί εντελώς. Για να την εμφανίσετε ξανά, πατήστε Ctrl+M.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1253"/>
@@ -1911,7 +1911,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="2458"/>
         <source>Cleaning Folder Settings</source>
-        <translation>Εκκαθάριση των ρυθμίσεων του φακέλου</translation>
+        <translation>Εκκαθάριση ρυθμίσεων φακέλων</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2459"/>
@@ -1941,7 +1941,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="284"/>
         <source>Detailed List View</source>
-        <translation>Αναλυτική προβολή λίστας</translation>
+        <translation>Προβολή αναλυτικού καταστίχου</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="378"/>
@@ -1951,7 +1951,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="402"/>
         <source>Open user-defined list</source>
-        <translation>Άνοιγμα του κατάστιχου καθορισμένο από τον χρήστη</translation>
+        <translation>Άνοιγμα του καταστίχου που έχει ορίσει ο χρήστης</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="659"/>
@@ -2035,7 +2035,7 @@ They might be useful if those folders are created again.</source>
         <location filename="../tabpage.cpp" line="838"/>
         <location filename="../tabpage.cpp" line="852"/>
         <source>Link to</source>
-        <translation>Δεσμός σε</translation>
+        <translation>Σύνδεσμος προς</translation>
     </message>
     <message numerus="yes">
         <location filename="../tabpage.cpp" line="864"/>
@@ -2174,7 +2174,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="585"/>
         <source>Remember the size of the last closed window</source>
-        <translation>Απομνημόνευση του μεγέθους του τελευταία κλεισμένου παραθύρου</translation>
+        <translation>Απομνημόνευση του μεγέθους του παραθύρου που έκλεισε τελευταίο</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="592"/>
@@ -2214,7 +2214,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="186"/>
         <source>Confirm before deleting files</source>
-        <translation>Επιβεβαίωση πριν τη διαγραφή των αρχείων</translation>
+        <translation>Επιβεβαίωση πριν από τη διαγραφή των αρχείων</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="193"/>
@@ -2244,13 +2244,13 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="95"/>
         <source>If this is unchecked, the DE setting will be used.</source>
-        <translation>Αν είναι επιλεγμένο θα χρησιμοποιηθεί η ρύθμιση του περιβάλλοντος εργασίας.</translation>
+        <translation>Αν δεν είναι επιλεγμένο, θα χρησιμοποιηθεί η ρύθμιση του περιβάλλοντος εργασίας.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="108"/>
         <location filename="../preferences.ui" line="121"/>
         <source>Set to zero to disable auto-selection.</source>
-        <translation>Ορίστε το σε μηδέν για απενεργοποίηση της αυτόματης επιλογής.</translation>
+        <translation>Ορίστε την τιμή σε μηδέν για να απενεργοποιήσετε την αυτόματη επιλογή.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="111"/>
@@ -2275,19 +2275,19 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="200"/>
         <source>Erase files on removable media instead of Trash creation</source>
-        <translation>Διαγραφή των αρχείων των αφαιρούμενων συσκευών αντί για τη δημιουργία ενός κάδου απορριμμάτων</translation>
+        <translation>Οριστική διαγραφή των αρχείων από τα αφαιρούμενα μέσα αντί για δημιουργία κάδου απορριμμάτων</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="207"/>
         <source>Confirm before moving files into Trash</source>
-        <translation>Επιβεβαίωση πριν την μετακίνηση των αρχείων στον κάδο απορριμμάτων</translation>
+        <translation>Επιβεβαίωση πριν από τη μετακίνηση των αρχείων στα απορρίμματα</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="214"/>
         <location filename="../preferences.ui" line="414"/>
         <location filename="../preferences.ui" line="424"/>
         <source>Requires application restart to take effect completely</source>
-        <translation>Απαιτείται επανεκκίνηση της εφαρμογής για να λάβει χώρα ολοκληρωτικά η ρύθμιση</translation>
+        <translation>Απαιτείται επανεκκίνηση της εφαρμογής για να εφαρμοστεί πλήρως η ρύθμιση</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="217"/>
@@ -2314,7 +2314,7 @@ They might be useful if those folders are created again.</source>
         <location filename="../preferences.ui" line="347"/>
         <location filename="../preferences.ui" line="357"/>
         <source>Used by Compact View and Detailed List View</source>
-        <translation>Χρησιμοποιείται από την συμπαγής προβολή και την αναλυτική προβολή</translation>
+        <translation>Χρησιμοποιείται από τη συμπαγή προβολή και την προβολή αναλυτικού καταστίχου</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="364"/>
@@ -2330,7 +2330,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="407"/>
         <source>Treat backup files as hidden</source>
-        <translation>Διαχείριση των αρχείων αντιγράφων ασφαλείας ως κρυφά</translation>
+        <translation>Να θεωρούνται κρυφά τα αρχεία αντιγράφων ασφαλείας</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="427"/>
@@ -2340,7 +2340,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="464"/>
         <source>Minimum item margins in icon view:</source>
-        <translation>Ελάχιστο περιθώριο αντικειμένων στην προβολή εικονιδίων:</translation>
+        <translation>Ελάχιστα περιθώρια αντικειμένων στην προβολή εικονιδίων:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="471"/>
@@ -2363,7 +2363,7 @@ They might be useful if those folders are created again.</source>
         <source>3 px by default.
 A space is also reserved for 3 lines of text.</source>
         <translation>3 εικ εξ ορισμού.
-Επίσης δεσμεύεται μια θέση για 3 γραμμές κειμένου.</translation>
+Δεσμεύεται επίσης χώρος για 3 γραμμές κειμένου.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="511"/>
@@ -2374,13 +2374,13 @@ A space is also reserved for 3 lines of text.</source>
         <location filename="../preferences.ui" line="560"/>
         <source>When unchecked, the tab bar will be shown
 only if there are more than one tab.</source>
-        <translation>Όταν δεν είναι επιλεγμένο, εμφανίζεται η γραμμή καρτελών
-μόνο αν υπάρχουν περισσότερες από μια καρτέλες.</translation>
+        <translation>Αν η επιλογή είναι απενεργοποιημένη, η γραμμή καρτελών εμφανίζεται
+μόνο όταν υπάρχουν τουλάχιστον δύο καρτέλες.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="578"/>
         <source>Switch to newly opened tab</source>
-        <translation>Μετάβαση στην νέα ανοιγμένη καρτέλα</translation>
+        <translation>Μετάβαση στην καρτέλα που μόλις άνοιξε</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="620"/>
@@ -2393,14 +2393,14 @@ only if there are more than one tab.</source>
         <source>The built-in thumbnailer makes thumbnails of images that are supported by Qt.
 
 Usually, most image types are supported. The default size limit is 4 MiB.</source>
-        <translation>Ο ενσωματωμένος δημιουργός εικόνων επισκόπησης δημιουργεί εικόνες επισκόπησης υποστηριζόμενες απο την Qt.
+        <translation>Το ενσωματωμένο εργαλείο δημιουργεί εικόνες επισκόπησης για τους τύπους εικόνων που υποστηρίζει η Qt.
 
-Συνήθως, υποστηρίζονται οι περισσότεροι τύποι εικόνων. Το προκαθορισμένο μέγεθος είναι 4MiB.</translation>
+Συνήθως υποστηρίζονται οι περισσότεροι τύποι εικόνων. Το προκαθορισμένο όριο μεγέθους είναι 4 MiB.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="675"/>
         <source>Image size limit for built-in thumbnailer:</source>
-        <translation>Όριο μεγέθους εικόνας για την δημιουργία επισκόπησης:</translation>
+        <translation>Όριο μεγέθους εικόνας για το ενσωματωμένο εργαλείο επισκόπησης:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="687"/>
@@ -2414,14 +2414,14 @@ Usually, most image types are supported. The default size limit is 4 MiB.</sourc
         <source>If existing, external thumbnailers are used for videos, PDF documents, etc.
 
 A value of -1 means that there is no limit for the file size (the default).</source>
-        <translation>Αν ισχύει, χρησιμοποιούνται εξωτερικές εικόνες επισκόπησης για βίντεο, έγγραφα PDF, κλπ.
+        <translation>Οι εικόνες επισκόπησης για βίντεο, έγγραφα PDF κλπ. δημιουργούνται με εξωτερικά εργαλεία, εφόσον είναι διαθέσιμα.
 
-Η τιμή 1 σημαίνει ότι δεν υπάρχει όριο για το μέγεθος του αρχείου (η προκαθορισμένη).</translation>
+Η προκαθορισμένη τιμή -1 σημαίνει ότι δεν υπάρχει όριο για το μέγεθος του αρχείου.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="708"/>
         <source>File size limit for external thumbnailers:</source>
-        <translation>Όριο μεγέθους αρχείου για εξωτερικές εικόνες επισκόπησης:</translation>
+        <translation>Όριο μεγέθους αρχείου για τα εξωτερικά εργαλεία επισκόπησης:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="720"/>
@@ -2433,12 +2433,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Απενεργοποιήστε αυτή την επιλογή αν αργούν να ανοίξουν οι φάκελοι σε προσαρτημένα συστήματα αρχείων δικτύου.
+
+Μετά την αλλαγή της ρύθμισης, επαναφορτώστε τους ανοιχτούς φακέλους.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Εμφάνιση προσαρμοσμένων εικονιδίων για τους φακέλους</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>
@@ -2480,7 +2482,8 @@ or does not have such an option; required otherwise.</source>
         <location filename="../preferences.ui" line="903"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
-        <translation>Είναι προαιρετικό και εξαρτάται από το τερματικό,&#x2028;και μπορεί να είναι οποιαδήποτε ομάδα προσαρμοσμένων ορισμάτων.</translation>
+        <translation>Το πεδίο είναι προαιρετικό. Ανάλογα με το τερματικό,
+μπορείτε να ορίσετε οποιονδήποτε συνδυασμό προσαρμοσμένων ορισμάτων.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="981"/>
@@ -2500,7 +2503,7 @@ and can be any group of custom options.</source>
     <message>
         <location filename="../preferences.ui" line="1017"/>
         <source>Does not work with the detailed list mode</source>
-        <translation>Δεν λειτουργεί στην προβολή λεπτομερούς λίστας</translation>
+        <translation>Δεν λειτουργεί στην προβολή αναλυτικού καταστίχου</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1020"/>
@@ -2517,7 +2520,7 @@ and can be any group of custom options.</source>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
         <translation>Κάντε διπλό κλικ σε μια συντόμευση για να την αλλάξετε.
-Χρησιμοποιήστε ένα πλήκτρο τροποποίησης για την εκκαθάριση μιας συντόμευσης στη λειτουργία επεξεργασίας.</translation>
+Για να την εκκαθαρίσετε, πατήστε ένα πλήκτρο τροποποίησης στη λειτουργία επεξεργασίας.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1077"/>
@@ -2543,7 +2546,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="1141"/>
         <source>Application restart is needed for changes to take effect.</source>
-        <translation>Για να λάβουν χώρα οι τροποποιήσεις απαιτείται επανεκκίνηση της εφαρμογής.</translation>
+        <translation>Για να ισχύσουν οι αλλαγές, απαιτείται επανεκκίνηση της εφαρμογής.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="141"/>
@@ -2558,7 +2561,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="234"/>
         <source>Open folders in new tabs as far as possible</source>
-        <translation>Άνοιγμα των φακέλων σε νέες καρτέλες στο πλαίσιο του εφικτού</translation>
+        <translation>Άνοιγμα των φακέλων σε νέες καρτέλες όποτε είναι δυνατόν</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="237"/>
@@ -2573,7 +2576,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="434"/>
         <source>Do not show file tooltips</source>
-        <translation>Να μην εμφανίζονται οι υποδείξεις του αρχείου</translation>
+        <translation>Να μην εμφανίζονται οι υποδείξεις αρχείων</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="441"/>
@@ -2608,7 +2611,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="801"/>
         <source>When removable medium unmounted:</source>
-        <translation>Κατά την αποπροσάρτηση ενός αφαιρουμένου μέσου:</translation>
+        <translation>Κατά την αποπροσάρτηση αφαιρούμενου μέσου:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="807"/>
@@ -2618,7 +2621,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="814"/>
         <source>Chan&amp;ge folder in the tab to home folder</source>
-        <translation>Α&amp;λλαγή του φακέλου της καρτέλας στον προσωπικό κατάλογο</translation>
+        <translation>Μετάβαση στον &amp;προσωπικό φάκελο στην ίδια καρτέλα</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="841"/>
@@ -2640,7 +2643,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="935"/>
         <source>Archiver in&amp;tegration:</source>
-        <translation>Ενσωμάτωση αρ&amp;χειοθέτησης:</translation>
+        <translation>Ενσωμάτωση προγράμματος αρ&amp;χειοθέτησης:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="951"/>
@@ -2650,17 +2653,17 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="957"/>
         <source>Show only user defined templates in menu</source>
-        <translation>Εμφάνιση στο μενού μόνο των πρότυπων που έχουν καθοριστεί από τον χρήστη</translation>
+        <translation>Εμφάνιση στο μενού μόνο των προτύπων που έχει ορίσει ο χρήστης</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="964"/>
         <source>Show only one template for each MIME type</source>
-        <translation>Εμφάνιση ενός μόνο πρότυπου για κάθε τύπο MIME</translation>
+        <translation>Εμφάνιση ενός μόνο προτύπου για κάθε τύπο MIME</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="971"/>
         <source>Run default application after creation from template</source>
-        <translation>Εκτέλεση της εξ ορισμού εφαρμογής μετά τη δημιουργία από το πρότυπο</translation>
+        <translation>Εκτέλεση της προκαθορισμένης εφαρμογής μετά τη δημιουργία αρχείου από πρότυπο</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="400"/>
@@ -2716,19 +2719,19 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="277"/>
         <location filename="../bulkrename.cpp" line="319"/>
         <source>No file could be renamed.</source>
-        <translation>Κανένα αρχείο δεν μετονομάσθηκε.</translation>
+        <translation>Δεν ήταν δυνατή η μετονομασία κανενός αρχείου.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="224"/>
         <location filename="../bulkrename.cpp" line="281"/>
         <location filename="../bulkrename.cpp" line="323"/>
         <source>Some files could not be renamed.</source>
-        <translation>Μερικά αρχεία δεν μπόρεσαν να μετονομασθούν.</translation>
+        <translation>Δεν ήταν δυνατή η μετονομασία ορισμένων αρχείων.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="234"/>
         <source>Nothing to find.</source>
-        <translation>Κανένα λήμμα προς αναζήτηση.</translation>
+        <translation>Δεν υπάρχει κείμενο προς αναζήτηση.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="243"/>
@@ -2738,7 +2741,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../tabpage.cpp" line="1192"/>
         <source>Cannot open as Admin.</source>
-        <translation>Αδυναμία ανοίγματος ως Διαχειριστής.</translation>
+        <translation>Αδυναμία ανοίγματος ως διαχειριστής.</translation>
     </message>
 </context>
 </TS>

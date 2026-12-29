@@ -196,12 +196,12 @@ Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.<
     <message>
         <location filename="../connect.ui" line="80"/>
         <source>Anonymous &amp;login</source>
-        <translation>Anonīma &amp;pieteikšanās</translation>
+        <translation>Anonīma &amp;pierakstīšanās</translation>
     </message>
     <message>
         <location filename="../connect.ui" line="90"/>
         <source>Login as &amp;user:</source>
-        <translation>Pieteikties kā &amp;lietotājam:</translation>
+        <translation>Pierakstīties kā &amp;lietotājam:</translation>
     </message>
     <message>
         <location filename="../connect.ui" line="29"/>
@@ -2438,12 +2438,14 @@ Vērtība -1 nozīmē, ka datnes izmēram nav ierobežojuma (noklusējums).</tra
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Atspējojiet šo, ja mapes piemontētos tīkla resursos atveras lēni.
+
+Pēc šī iestatījuma maiņas atvērtās mapes ir jāpārlādē.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Rādīt pielāgotās mapju ikonas</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>

@@ -613,7 +613,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>სამუშაო მაგიდის ელემენტების გაწელვა ერთზე მეტ ეკრანზე</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -1629,7 +1629,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1955,12 +1955,12 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
-        <translation type="unfinished"></translation>
+        <translation>აკრეფილი მალსახმობი დაცულია.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;გაფრთხილება: აღმოჩენილია საეჭვო მალსახმობი!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -2238,7 +2238,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>მალსახმობები</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
@@ -2432,12 +2432,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>გამორთეთ ეს, თუ ქსელიდან მიმაგრებული დისკები ნელა იხსნება.
+
+ამის შეცვლის შემდეგ ღია საქაღალდეები თავიდან უნდა გახსნათ.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>საქაღალდის მორგებული ხატულების ჩვენება</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>
@@ -2510,34 +2512,35 @@ and can be any group of custom options.</source>
     <message>
         <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
-        <translation type="unfinished"></translation>
+        <translation>ფილტრი...</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>ორმაგი წკაპი მალსახმობზე მისი შეცვლისთვის.
+გამოიყენეთ მოდიფიკატორი ღილაკი ჩასწორების რეჟიმში მის გასასუფთავებლად.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
-        <translation type="unfinished">პარამეტრები</translation>
+        <translation>ქმედება</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
-        <translation type="unfinished">მალმხმობი</translation>
+        <translation>მალსახმობი</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1087"/>
         <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>ნაგულისხმევი</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>ნაგულისხმევი მალსახმობების აღდგენა</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1141"/>
