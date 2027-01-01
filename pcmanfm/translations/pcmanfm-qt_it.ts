@@ -2446,12 +2446,14 @@ Un valore di -1 significa nessun limite (predefinito).</translation>
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Disabilita questo se cartelle di rete aprono lentamente.
+
+Cartelle aperte dovrebbero essere riaperte quando è stato cambiato.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Mostra le icone delle cartelle personalizzate</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="981"/>

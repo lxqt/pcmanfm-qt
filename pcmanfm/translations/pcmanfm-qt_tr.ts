@@ -614,7 +614,7 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Masaüstü ögelerini birden fazla ekrana dağıtın</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -1630,7 +1630,7 @@ olarak seçilmese bile sol tıklandığında PCManFM-Qt&apos;de açılır.</tran
         <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1955,12 +1955,12 @@ Bu klasörler yeniden oluşturulursa faydalı olabilirler.</translation>
     <message>
         <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Yazılan kısayol ayrılmıştı.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Uyarı: Belirsiz bir kısayol tespit edildi!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -2228,12 +2228,12 @@ Bu klasörler yeniden oluşturulursa faydalı olabilirler.</translation>
     <message>
         <location filename="../preferences.ui" line="40"/>
         <source>Display</source>
-        <translation>Görünüm</translation>
+        <translation>Göster</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Kısayollar</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
@@ -2345,7 +2345,7 @@ Bu klasörler yeniden oluşturulursa faydalı olabilirler.</translation>
         <location filename="../preferences.ui" line="474"/>
         <location filename="../preferences.ui" line="498"/>
         <source> px</source>
-        <translation></translation>
+        <translation> nk</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="487"/>
@@ -2427,12 +2427,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Ağ bağlantılarında dizinler yavaş açılıyorsa bu seçeneği devre dışı bırakın.
+
+Bu ayar değiştirildikten sonra açık olan dizinlerin yeniden yüklenmesi gerekir.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Özel dizin simgelerini göster</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>
@@ -2505,34 +2507,35 @@ ve herhangi bir özel seçenek grubu olabilir.</translation>
     <message>
         <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
-        <translation type="unfinished"></translation>
+        <translation>Süzgeç...</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Bir kısayolu değiştirmek için üzerine çift tıklayın.
+Düzenleme kipinde bir kısayolu silmek için bir değiştirici tuşu kullanın.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
-        <translation type="unfinished">Eylem</translation>
+        <translation>Eylem</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
-        <translation type="unfinished">Kısayol</translation>
+        <translation>Kısayol</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1087"/>
         <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Varsayılan kısayolları geri yükle</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1141"/>

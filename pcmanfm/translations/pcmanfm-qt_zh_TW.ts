@@ -614,7 +614,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>分散桌面項目於多重螢幕上</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -2575,12 +2575,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>停用此功能，如果資料夾在網路掛載中開啟緩慢。
+
+開啟資料夾變應會重新載入，在變更此項容之後。</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>顯示自訂資料夾圖示</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="951"/>

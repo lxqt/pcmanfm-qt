@@ -6,7 +6,7 @@
     <message>
         <location filename="../about.ui" line="14"/>
         <source>About</source>
-        <translation>Осы туралы</translation>
+        <translation>Бағдарлама туралы</translation>
     </message>
     <message>
         <location filename="../about.ui" line="23"/>
@@ -16,7 +16,7 @@
     <message>
         <location filename="../about.ui" line="46"/>
         <source>Lightweight file manager</source>
-        <translation>Жеңіл файлдар басқарушысы</translation>
+        <translation>Жеңіл файл басқарушысы</translation>
     </message>
     <message>
         <location filename="../about.ui" line="120"/>
@@ -46,23 +46,23 @@ GNU General Public License for more details.
 You should have received a copy of the GNU General Public License
 along with this program; if not, write to the Free Software
 Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA  02110-1301, USA.</source>
-        <translation>PCManFM-Qt файлдар басқарушысы
+        <translation>PCManFM-Qt файл басқарушысы
 
-Авторлық құқықтары (C) 2009 - 2014 洪任諭 (Hong Jen Yee)
+Авторлық құқық (C) 2009 - 2014 洪任諭 (Hong Jen Yee)
 
-Бұл еркін бағдарлама; сіз оны Free Software Foundation шығарған
-GNU General Public License аясында еркін тарата немесе/және
-өзгерте аласыз; лицензия нұсқасы 2 немесе (тандауыңызша)
-кез-келген кейін шыққан.
+Бұл еркін бағдарламалық қамтама. Оны Free Software Foundation
+жариялаған GNU General Public License лицензиясының 2-нұсқасының
+немесе өз қалауыңыз бойынша кез келген кейінгі нұсқасының
+шарттарымен қайта таратуға, өзгертуге немесе екеуін де жасауға болады.
 
-Бұл бағдарлама пайдалы болады деген сеніммен таратылады,
-бірақ ЕШҚАНДАЙ КЕПІЛДЕМЕ берілмейді; КОММЕРЦИЯЛЫҚ ҚҰНДЫЛЫҚ
-немесе белгілі бір МАҚСАТТАРҒА СӘЙКЕС КЕЛЕТІНІ үшін де. 
-Көбірек білу үшін GNU General Public License қараңыз.
+Бағдарлама пайдаға жарайды деген үмітпен таратылады, бірақ
+ЕШҚАНДАЙ КЕПІЛДІК, соның ішінде САТУҒА ЖАРАМДЫЛЫҚ немесе
+БЕЛГІЛІ БІР МАҚСАТҚА СӘЙКЕСТІК жөніндегі тұспалды кепілдік те берілмейді.
+Толығырақ GNU General Public License лицензиясынан қараңыз.
 
-Сіз осы бағдарламамен бірге GNU General Public License көшірмесін
-алуыңыз керек еді; олай болмаса, Free Software Foundation, Inc.
-ұйымына хабарласыңыз, 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</translation>
+Осы бағдарламамен бірге GNU General Public License лицензиясының
+көшірмесі берілуі керек. Оны алмаған болсаңыз, мына мекенжайға жазыңыз:
+Free Software Foundation, Inc., 51 Franklin Street, Fifth Floor, Boston, MA 02110-1301, USA.</translation>
     </message>
     <message>
         <location filename="../about.ui" line="111"/>
@@ -90,12 +90,12 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../autorun.ui" line="14"/>
         <source>Removable medium is inserted</source>
-        <translation>Ауыстырмалы тасушы салынды</translation>
+        <translation>Алынбалы тасушы қосылды</translation>
     </message>
     <message>
         <location filename="../autorun.ui" line="32"/>
         <source>&lt;b&gt;Removable medium is inserted&lt;/b&gt;</source>
-        <translation>&lt;b&gt;Ауыстырмалы тасушы салынды&lt;/b&gt;</translation>
+        <translation>&lt;b&gt;Алынбалы тасушы қосылды&lt;/b&gt;</translation>
     </message>
     <message>
         <location filename="../autorun.ui" line="39"/>
@@ -105,12 +105,12 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../autorun.ui" line="46"/>
         <source>Detecting...</source>
-        <translation>Анықтау...</translation>
+        <translation>Анықталуда...</translation>
     </message>
     <message>
         <location filename="../autorun.ui" line="55"/>
         <source>Please select the action you want to perform:</source>
-        <translation>Орындау үшін әрекетті таңдаңыз:</translation>
+        <translation>Орындалатын әрекетті таңдаңыз:</translation>
     </message>
 </context>
 <context>
@@ -118,27 +118,27 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../bulk-rename.ui" line="6"/>
         <source>Bulk Rename</source>
-        <translation>Топтап атын ауыстыру</translation>
+        <translation>Топтап атын өзгерту</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="12"/>
         <source>Serial Renaming</source>
-        <translation>Реттік атын өзгерту</translation>
+        <translation>Рет нөмірімен атын өзгерту</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="36"/>
         <source># will be replaced by numbers starting with:</source>
-        <translation># таңбасы келесіден басталатын санмен алмастырылады:</translation>
+        <translation># таңбасы мына мәннен басталатын нөмірлермен алмастырылады:</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="68"/>
         <source>Pad numbers with zero if possible</source>
-        <translation>Мүмкін болса, санды нөлдермен қоршау</translation>
+        <translation>Мүмкін болса, нөмірлердің алдына нөл қосу</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="75"/>
         <source>Use localized numbers</source>
-        <translation>Локализацияланған сандарды қолдану</translation>
+        <translation>Аймақтық сан пішімін қолдану</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="85"/>
@@ -148,12 +148,12 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../bulk-rename.ui" line="97"/>
         <source>Find in names:</source>
-        <translation>Атаулардан табу:</translation>
+        <translation>Атаулардан іздеу:</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="107"/>
         <source>Replace with:</source>
-        <translation>Мынаған алмастыру:</translation>
+        <translation>Алмастыратын мәтін:</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="117"/>
@@ -173,17 +173,17 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../bulk-rename.ui" line="146"/>
         <source>To upper case</source>
-        <translation>Бас әріптерге</translation>
+        <translation>Бас әріптерге ауыстыру</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="156"/>
         <source>To lower case</source>
-        <translation>Кіші әріптерге</translation>
+        <translation>Кіші әріптерге ауыстыру</translation>
     </message>
     <message>
         <location filename="../bulk-rename.ui" line="27"/>
         <source>Name#</source>
-        <translation>Аты#</translation>
+        <translation>Атау#</translation>
     </message>
 </context>
 <context>
@@ -196,7 +196,7 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../connect.ui" line="80"/>
         <source>Anonymous &amp;login</source>
-        <translation>Анонимды &amp;кіру</translation>
+        <translation>&amp;Анонимді кіру</translation>
     </message>
     <message>
         <location filename="../connect.ui" line="90"/>
@@ -234,17 +234,17 @@ GNU General Public License аясында еркін тарата немесе/�
     <message>
         <location filename="../desktopentrydialog.ui" line="14"/>
         <source>Create Launcher</source>
-        <translation>Жөнелткішті жасау</translation>
+        <translation>Іске қосқыш жасау</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="37"/>
         <source>Name:</source>
-        <translation>Аты:</translation>
+        <translation>Атауы:</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="44"/>
         <source>Specific name of this launcher.</source>
-        <translation>Бұл жөнелткіштің нақты аты.</translation>
+        <translation>Осы іске қосқыштың атауы.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="57"/>
@@ -256,9 +256,9 @@ GNU General Public License аясында еркін тарата немесе/�
         <source>A short description or generic name, like &quot;Web Browser&quot; or &quot;Home Directory&quot;.
 
 It can be left empty.</source>
-        <translation>Қысқаша сипаттамасы немесе жалпы аты, мысалы &quot;Веб-браузері&quot; немесе &quot;Үй бумасы&quot;.
+        <translation>Қысқаша сипаттама немесе «Веб-браузер», «Үй бумасы» сияқты жалпы атау.
 
-Бос етіп қалдыруға болады.</translation>
+Бос қалдыруға болады.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="76"/>
@@ -293,13 +293,13 @@ It can be left empty.</source>
     <message>
         <location filename="../desktopentrydialog.ui" line="150"/>
         <source>Icon to display in file manager, menus, etc.</source>
-        <translation>Файлдар басқарушысы, мәзірлер және т.б. жерде көрсетілетін таңбашасы.</translation>
+        <translation>Файл басқарушысында, мәзірлерде және т.б. жерде көрсетілетін таңбаша.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="172"/>
         <location filename="../desktopentrydialog.ui" line="182"/>
         <source>Run in terminal?</source>
-        <translation>Терминалда жөнелту керек пе?</translation>
+        <translation>Терминалда іске қосу керек пе?</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="175"/>
@@ -309,7 +309,7 @@ It can be left empty.</source>
     <message>
         <location filename="../desktopentrydialog.ui" line="185"/>
         <source>Whether the launched program should run in a terminal window.</source>
-        <translation>Жөнелтілген команда терминал терезесінде орындалуы керек пе.</translation>
+        <translation>Қолданба терминал терезесінде орындала ма.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="189"/>
@@ -329,7 +329,7 @@ It can be left empty.</source>
     <message>
         <location filename="../desktopentrydialog.ui" line="209"/>
         <source>Whether this is a link or executes a command.</source>
-        <translation>Бұл сілтеме немесе команданың орындалуы ма.</translation>
+        <translation>Жазба сілтемені аша ма, әлде команда орындай ма.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.ui" line="213"/>
@@ -353,9 +353,9 @@ It can be left empty.</source>
 It is needed only when you want to use the created file in the main menu. Otherwise, you could leave it empty.
 
 Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</source>
-        <translation>Жазба көрсетілуі тиіс санаттар, нүктелі үтірмен бөлінген, егер ол жазба DE негізгі мәзірінде пайдаланылса (мысалы, ~/.local/share/applications ішіне қойылғанда) .
+        <translation>Жазба жұмыс үстелі ортасының басты мәзірінде қолданылса (мысалы, ~/.local/share/applications бумасына орналастырылса), көрсетілетін санаттарды нүктелі үтірмен ажыратыңыз.
 
-Ол жасалған файлды негізгі мәзірде пайдаланғыңыз келгенде ғана қажет. Болмаса, оны бос қалдыруға болады.
+Бұл өріс жасалған файлды басты мәзірде қолданғыңыз келсе ғана қажет. Басқа жағдайда оны бос қалдыруға болады.
 
 Мысалдар: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Network, Office, Settings, System, Utility, Qt.</translation>
     </message>
@@ -365,7 +365,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-folder.ui" line="14"/>
         <source>Form</source>
-        <translation>Форма</translation>
+        <translation>Пішін</translation>
     </message>
     <message>
         <location filename="../desktop-folder.ui" line="23"/>
@@ -385,7 +385,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-folder.ui" line="42"/>
         <source>Folder path</source>
-        <translation>Бумаға дейінгі жол</translation>
+        <translation>Бума жолы</translation>
     </message>
     <message>
         <location filename="../desktop-folder.ui" line="49"/>
@@ -398,7 +398,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="14"/>
         <source>Desktop Preferences</source>
-        <translation>Жұмыс үстел баптаулары</translation>
+        <translation>Жұмыс үстелінің баптаулары</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="338"/>
@@ -409,17 +409,17 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="385"/>
         <source>Wallpaper mode:</source>
-        <translation>Түсқағаз режимі:</translation>
+        <translation>Тұсқағаз режимі:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="408"/>
         <source>Wallpaper image file:</source>
-        <translation>Түсқағаздың сурет файлы:</translation>
+        <translation>Тұсқағаз суретінің файлы:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="350"/>
         <source>Select background color:</source>
-        <translation>Фон суретін таңдау:</translation>
+        <translation>Фон түсін таңдау:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="417"/>
@@ -429,7 +429,7 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="423"/>
         <source>Image file path</source>
-        <translation>Сурет файлына дейінгі жол</translation>
+        <translation>Сурет файлының жолы</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="430"/>
@@ -444,12 +444,12 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="36"/>
         <source>Icon size:</source>
-        <translation>Таңбашалар өлшемі:</translation>
+        <translation>Таңбаша өлшемі:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="49"/>
         <source>Label Text</source>
-        <translation>Жазулар мәтіні</translation>
+        <translation>Жазу мәтіні</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="113"/>
@@ -479,12 +479,12 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
     <message>
         <location filename="../desktop-preferences.ui" line="145"/>
         <source>Minimum item margins:</source>
-        <translation>Элементтердің минималды шеттері:</translation>
+        <translation>Элементтердің ең кіші шегіністері:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="152"/>
         <source>3 px by default.</source>
-        <translation>Үнсіз келісім бойынша - 3 пиксель.</translation>
+        <translation>Әдепкі бойынша 3 пиксель.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="155"/>
@@ -505,8 +505,8 @@ Examples: AudioVideo, Audio, Video, Development, Education, Game, Graphics, Netw
         <location filename="../desktop-preferences.ui" line="175"/>
         <source>1 px by default.
 A space is also reserved for 3 lines of text.</source>
-        <translation>Әдетте 1 пиксель.
-Сондай-ақ 3 мәтін жолы үшін орын қалдырылған.</translation>
+        <translation>Әдепкі бойынша 1 пиксель.
+Сондай-ақ мәтіннің 3 жолына орын бөлінеді.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="192"/>
@@ -516,19 +516,19 @@ A space is also reserved for 3 lines of text.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="230"/>
         <source>Margins of work area:</source>
-        <translation>Жұмыс аймағының шет өрістері:</translation>
+        <translation>Жұмыс аймағының шегіністері:</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="303"/>
         <source>By default, desktop folders will be opened in PCManFM-Qt if they
 are left clicked, even when it is not the default file manager.</source>
-        <translation>Әдетте, жұмыс үстелі бумалары сол жақ батырмамен шертілгенде, PCManFM-Qt бағдарламасында ашылады,
-тіпті ол әдеттегі файл басқарушысы болмаса да.</translation>
+        <translation>Әдепкіде жұмыс үстеліндегі бумаларды сол жақ батырмамен шерткенде,
+әдепкі файл басқарушысы басқа болса да, олар PCManFM-Qt қолданбасында ашылады.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="307"/>
         <source>Open desktop folders in default file manager by left clicking</source>
-        <translation>Жұмыс үстелі бумаларын сол жақ батырмамен шерту арқылы әдеттегі файл басқарушысында ашу</translation>
+        <translation>Жұмыс үстеліндегі бумаларды сол жақ батырмамен шертіп, әдепкі файл басқарушысында ашу</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="314"/>
@@ -543,12 +543,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="439"/>
         <source>Cache may reduce the quality of displayed image as a trade-off.</source>
-        <translation>Кэштеу сурет сапасын төмендетуі мүмкін.</translation>
+        <translation>Кэшті қолдану көрсетілетін суреттің сапасын төмендетуі мүмкін.</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="442"/>
         <source>Do not use wallpaper cache</source>
-        <translation>Тұсқағаздар кэшін қолданбау</translation>
+        <translation>Тұсқағаз кэшін қолданбау</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="449"/>
@@ -608,12 +608,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="676"/>
         <source>Do not show file tooltips</source>
-        <translation>Файлдың қалқымалы нұсқауларын көрсетпеу</translation>
+        <translation>Файлдардың қалқымалы көмегін көрсетпеу</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="683"/>
         <source>Spread desktop items over multiple screens</source>
-        <translation type="unfinished"></translation>
+        <translation>Жұмыс үстелінің элементтерін бірнеше экранға тарату</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="508"/>
@@ -623,7 +623,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktop-preferences.ui" line="597"/>
         <source>Randomize the slide show</source>
-        <translation>Слайдшоуды кездейсоқ ретпен қою</translation>
+        <translation>Слайдтарды кездейсоқ ретпен көрсету</translation>
     </message>
     <message>
         <location filename="../desktop-preferences.ui" line="630"/>
@@ -661,12 +661,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="14"/>
         <source>Hidden Shortcuts</source>
-        <translation>Жасырын жарлықтар</translation>
+        <translation>Жасырын пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="21"/>
         <source>Shortcut</source>
-        <translation>Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="26"/>
@@ -681,7 +681,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="34"/>
         <source>Focus view, clear filter bar</source>
-        <translation>Көрініске фокустау, сүзгі жолағын тазарту</translation>
+        <translation>Фокусты көрініске беру, сүзгі жолағын тазарту</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="39"/>
@@ -691,7 +691,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="42"/>
         <source>Focus side-pane</source>
-        <translation>Бүйірлік панельге фокустау</translation>
+        <translation>Фокусты бүйірлік панельге беру</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="47"/>
@@ -702,7 +702,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../shortcuts.ui" line="50"/>
         <location filename="../shortcuts.ui" line="58"/>
         <source>Focus path entry</source>
-        <translation>Жол өрісіне фокустау</translation>
+        <translation>Фокусты жол өрісіне беру</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="55"/>
@@ -765,7 +765,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="114"/>
         <source>Go up</source>
-        <translation>Жоғарыға</translation>
+        <translation>Жоғарғы бумаға өту</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="119"/>
@@ -775,7 +775,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="122"/>
         <source>Search dialog</source>
-        <translation>Іздеу сұхбаты</translation>
+        <translation>Іздеу диалогы</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="127"/>
@@ -805,17 +805,17 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../shortcuts.ui" line="138"/>
         <source>Move file on dropping</source>
-        <translation>Тастаған кезде файлды жылжыту</translation>
+        <translation>Сүйреп әкелген файлды жылжыту</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="146"/>
         <source>Copy file on dropping</source>
-        <translation>Тастаған кезде файлды көшіру</translation>
+        <translation>Сүйреп әкелген файлды көшіру</translation>
     </message>
     <message>
         <location filename="../shortcuts.ui" line="154"/>
         <source>Make a symlink on dropping</source>
-        <translation>Тастаған кезде символдық сілтеме жасау</translation>
+        <translation>Сүйреп әкелген файлға символдық сілтеме жасау</translation>
     </message>
 </context>
 <context>
@@ -823,12 +823,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="14"/>
         <source>File Manager</source>
-        <translation>Файлдар басқарушысы</translation>
+        <translation>Файл басқарушысы</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="80"/>
         <source>Recent F&amp;iles</source>
-        <translation>Соңғы фа&amp;йлдар</translation>
+        <translation>Жуырдағы фа&amp;йлдар</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="141"/>
@@ -853,12 +853,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="288"/>
         <source>Go &amp;Up</source>
-        <translation>Жоғары &amp;шығу</translation>
+        <translation>&amp;Жоғарғы бумаға өту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="291"/>
         <source>Go Up</source>
-        <translation>Жоғары шығу</translation>
+        <translation>Жоғарғы бумаға өту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="294"/>
@@ -868,7 +868,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="302"/>
         <source>&amp;Home</source>
-        <translation>Ү&amp;й</translation>
+        <translation>&amp;Үй бумасы</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="305"/>
@@ -918,7 +918,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="362"/>
         <source>Show &amp;Hidden</source>
-        <translation>&amp;Жасырынды көрсету</translation>
+        <translation>&amp;Жасырын файлдарды көрсету</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="365"/>
@@ -1013,7 +1013,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="475"/>
         <source>&amp;Copy</source>
-        <translation>&amp;Көшіріп алу</translation>
+        <translation>&amp;Көшіру</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="478"/>
@@ -1043,7 +1043,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="505"/>
         <source>De&amp;select All</source>
-        <translation>Барлығынан таңдауды а&amp;лып тастау</translation>
+        <translation>Барлығын &amp;таңдаудан бас тарту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="508"/>
@@ -1068,7 +1068,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="543"/>
         <source>&amp;By File Name</source>
-        <translation>Файл аты &amp;бойынша</translation>
+        <translation>Файл &amp;атауы бойынша</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="551"/>
@@ -1108,7 +1108,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="607"/>
         <source>&amp;Hidden Last</source>
-        <translation>&amp;Жасырын соңында</translation>
+        <translation>&amp;Жасырын элементтерді соңында көрсету</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="903"/>
@@ -1118,12 +1118,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="990"/>
         <source>Preserve Settings Recursively from &amp;Here</source>
-        <translation>Баптауларды &amp;осы жерден рекурсивті түрде сақтау</translation>
+        <translation>Баптауларды &amp;осы бума мен оның ішкі бумаларына сақтау</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="995"/>
         <source>&amp;Go to Source of Inherited Settings</source>
-        <translation>&amp;Мұраланған баптаулардың бастапқы көзіне өту</translation>
+        <translation>&amp;Мұраланған баптаулар алынған бумаға өту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="1000"/>
@@ -1183,12 +1183,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="908"/>
         <source>&amp;Show/Focus Filter Bar</source>
-        <translation>Сүзгілер жолағын &amp;көрсету/фокустау</translation>
+        <translation>Сүзгі жолағын &amp;көрсету/оған фокус беру</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="911"/>
         <source>Show Filter Bar</source>
-        <translation>Сүзгілер жолағын көрсету</translation>
+        <translation>Сүзгі жолағын көрсету</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="914"/>
@@ -1243,7 +1243,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="969"/>
         <source>Hidden &amp;Shortcuts</source>
-        <translation>Жасырын &amp;жарлықтар</translation>
+        <translation>Жасырын &amp;пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="974"/>
@@ -1254,7 +1254,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../main-win.ui" line="979"/>
         <location filename="../main-win.ui" line="982"/>
         <source>Create Launcher</source>
-        <translation>Жөнелткішті жасау</translation>
+        <translation>Іске қосқыш жасау</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="803"/>
@@ -1264,7 +1264,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="808"/>
         <source>&amp;Clear All Filters</source>
-        <translation>Барлық сүзгілерді та&amp;зарту</translation>
+        <translation>Барлық сүзгіні та&amp;зарту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="811"/>
@@ -1299,12 +1299,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="894"/>
         <source>&amp;Bulk Rename</source>
-        <translation>&amp;Топтық атын өзгерту</translation>
+        <translation>&amp;Топтап атын өзгерту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="900"/>
         <source>Bulk Rename</source>
-        <translation>Топтап атын ауыстыру</translation>
+        <translation>Топтап атын өзгерту</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="832"/>
@@ -1314,7 +1314,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="800"/>
         <source>Permanent &amp;filter bar</source>
-        <translation>Тұрақты &amp;сүзгілер жолағы</translation>
+        <translation>Тұрақты &amp;сүзгі жолағы</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="840"/>
@@ -1345,7 +1345,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="162"/>
         <source>&amp;Customized View Settings</source>
-        <translation>&amp;Бапталған көрініс баптаулары</translation>
+        <translation>&amp;Пайдаланушылық көрініс баптаулары</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="618"/>
@@ -1385,12 +1385,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="649"/>
         <source>Alt+Right</source>
-        <translation>Alt+Оң жақ</translation>
+        <translation>Alt+Right</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="654"/>
         <source>&amp;Invert Selection</source>
-        <translation>Ерекшелеуді те&amp;рістеу</translation>
+        <translation>Таңдауды те&amp;рістеу</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="665"/>
@@ -1470,7 +1470,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="786"/>
         <source>&amp;Find Files</source>
-        <translation>&amp;Файлдарды табу</translation>
+        <translation>&amp;Файлдарды іздеу</translation>
     </message>
     <message>
         <location filename="../main-win.ui" line="792"/>
@@ -1521,7 +1521,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../main-win.ui" line="255"/>
         <source>Main Toolbar</source>
-        <translation>Негізгі сайман панелі</translation>
+        <translation>Негізгі саймандар панелі</translation>
     </message>
 </context>
 <context>
@@ -1529,7 +1529,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="193"/>
         <source>Name of configuration profile</source>
-        <translation>Баптау профилінің аты</translation>
+        <translation>Баптаулар профилінің атауы</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="193"/>
@@ -1559,7 +1559,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="208"/>
         <source>Open desktop preference dialog on the page with the specified name</source>
-        <translation>Жұмыс үстелінің баптаулар сұхбат терезесін көрсетілген атауы бар бетте ашу</translation>
+        <translation>Жұмыс үстелінің баптаулар диалогын көрсетілген бетте ашу</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="208"/>
@@ -1577,12 +1577,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="214"/>
         <source>Open Find Files utility</source>
-        <translation>Файлдарды іздеу утилитасын ашу</translation>
+        <translation>Файлдарды іздеу құралын ашу</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="217"/>
         <source>Set desktop wallpaper from image FILE</source>
-        <translation>Жұмыс үстелінің тұсқағазын сурет файлынан орнату</translation>
+        <translation>ФАЙЛ суретін жұмыс үстелінің тұсқағазы етіп орнату</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="217"/>
@@ -1602,7 +1602,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../application.cpp" line="223"/>
         <source>Open Preferences dialog on the page with the specified name</source>
-        <translation>Баптаулар сұхбат терезесін көрсетілген атауы бар бетте ашу</translation>
+        <translation>Баптаулар диалогын көрсетілген бетте ашу</translation>
     </message>
     <message>
         <location filename="../application.cpp" line="226"/>
@@ -1629,7 +1629,7 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../application.cpp" line="873"/>
         <source>%1 › %2</source>
         <extracomment>The text of an action in the shortcut editor; %1 is a menu title and %2 an action text</extracomment>
-        <translation type="unfinished"></translation>
+        <translation>%1 › %2</translation>
     </message>
 </context>
 <context>
@@ -1637,12 +1637,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../autorundialog.cpp" line="44"/>
         <source>Open in file manager</source>
-        <translation>Файлдар басқарушысында ашу</translation>
+        <translation>Файл басқарушысында ашу</translation>
     </message>
     <message>
         <location filename="../autorundialog.cpp" line="137"/>
         <source>Removable Disk</source>
-        <translation>Ауыстырмалы диск</translation>
+        <translation>Алынбалы диск</translation>
     </message>
 </context>
 <context>
@@ -1698,7 +1698,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktopentrydialog.cpp" line="40"/>
         <source>The URL to access.</source>
-        <translation>Қол жеткізілетін URL.</translation>
+        <translation>Ашылатын URL мекенжайы.</translation>
     </message>
     <message>
         <location filename="../desktopentrydialog.cpp" line="67"/>
@@ -1746,12 +1746,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="59"/>
         <source>Tile the image to fill the entire screen</source>
-        <translation>Бүкіл экранды толтыру үшін суретті плиткамен толтыру</translation>
+        <translation>Экранды суретті қайталап орналастыру арқылы толтыру</translation>
     </message>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="60"/>
         <source>Zoom the image to fill the entire screen</source>
-        <translation>Бүкіл экранды толтыру үшін суретті масштабтау</translation>
+        <translation>Экранды толтыру үшін суретті үлкейту</translation>
     </message>
     <message>
         <location filename="../desktoppreferencesdialog.cpp" line="288"/>
@@ -1774,20 +1774,20 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktopwindow.cpp" line="351"/>
         <source>Trash (One item)</source>
-        <translation>Қоқыс жәшігі (Бір элемент)</translation>
+        <translation>Қоқыс шелегі (бір элемент)</translation>
     </message>
     <message numerus="yes">
         <location filename="../desktopwindow.cpp" line="354"/>
         <source>Trash (%Ln items)</source>
         <translation>
-            <numerusform>Қоқыс шелегі (%Ln нәрсе)</numerusform>
-            <numerusform>Қоқыс шелегі (%Ln нәрсе)</numerusform>
+            <numerusform>Қоқыс шелегі (%Ln элемент)</numerusform>
+            <numerusform>Қоқыс шелегі (%Ln элемент)</numerusform>
         </translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="358"/>
         <source>Trash (Empty)</source>
-        <translation>Қоқыс жәшігі (Бос)</translation>
+        <translation>Қоқыс шелегі (бос)</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="393"/>
@@ -1808,12 +1808,12 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../desktopwindow.cpp" line="1086"/>
         <location filename="../desktopwindow.cpp" line="1126"/>
         <source>Stic&amp;k to Current Position</source>
-        <translation>Ағымдағы орнына жабысты&amp;ру</translation>
+        <translation>Ағымдағы орнына бе&amp;кіту</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="1094"/>
         <source>Empty Trash</source>
-        <translation>Қоқыс жәшігін тазарту</translation>
+        <translation>Қоқыс шелегін тазарту</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="1160"/>
@@ -1823,12 +1823,12 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../desktopwindow.cpp" line="1166"/>
         <source>Create Launcher</source>
-        <translation>Жөнелткішті жасау</translation>
+        <translation>Іске қосқыш жасау</translation>
     </message>
     <message>
         <location filename="../desktopwindow.cpp" line="1169"/>
         <source>Desktop Preferences</source>
-        <translation>Жұмыс үстел баптаулары</translation>
+        <translation>Жұмыс үстелінің баптаулары</translation>
     </message>
 </context>
 <context>
@@ -1852,7 +1852,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="142"/>
         <source>Root Instance</source>
-        <translation>Түбірлік дана</translation>
+        <translation>Әкімші құқықтарымен ашылған дана</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="806"/>
@@ -1862,7 +1862,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="807"/>
         <source>This will hide the menu bar completely, use Ctrl+M to show it again.</source>
-        <translation>Бұл мәзір жолағын толығымен жасырады, оны қайта көрсету үшін Ctrl+M пернесін қолданыңыз.</translation>
+        <translation>Мәзір жолағы толығымен жасырылады. Қайта көрсету үшін Ctrl+M тіркесімін басыңыз.</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="1253"/>
@@ -1894,7 +1894,7 @@ are left clicked, even when it is not the default file manager.</source>
     <message>
         <location filename="../mainwindow.cpp" line="2076"/>
         <source>Customized View Settings</source>
-        <translation>Бапталған көрініс баптаулары</translation>
+        <translation>Пайдаланушылық көрініс баптаулары</translation>
     </message>
     <message>
         <location filename="../mainwindow.cpp" line="2359"/>
@@ -1916,8 +1916,8 @@ are left clicked, even when it is not the default file manager.</source>
         <location filename="../mainwindow.cpp" line="2459"/>
         <source>Do you want to remove settings of nonexistent folders?
 They might be useful if those folders are created again.</source>
-        <translation>Жоқ бумалардың баптауларын өшіруді қалайсыз ба?
-Олар сол бумалар қайта жасалғанда пайдалы болуы мүмкін.</translation>
+        <translation>Қазір жоқ бумалардың баптауларын өшіру керек пе?
+Бұл бумалар қайта жасалса, баптаулар қажет болуы мүмкін.</translation>
     </message>
 </context>
 <context>
@@ -1925,7 +1925,7 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="281"/>
         <source>Icon View</source>
-        <translation>Таңбалашар ретіне қарау</translation>
+        <translation>Таңбашалар көрінісі</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="282"/>
@@ -1935,17 +1935,17 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="283"/>
         <source>Thumbnail View</source>
-        <translation>Кіші көріністер</translation>
+        <translation>Нобайлар көрінісі</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="284"/>
         <source>Detailed List View</source>
-        <translation>Толық тізім ретінде</translation>
+        <translation>Толық тізім көрінісі</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="378"/>
         <source>Remove if added by user</source>
-        <translation>Пайдаланушы қосқан болса, өшіру</translation>
+        <translation>Пайдаланушы қосқан болса, алып тастау</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="402"/>
@@ -1955,12 +1955,12 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferencesdialog.cpp" line="659"/>
         <source>The typed shortcut was reserved.</source>
-        <translation type="unfinished"></translation>
+        <translation>Енгізілген пернелер тіркесімі басқа әрекетке бекітілген.</translation>
     </message>
     <message>
         <location filename="../preferencesdialog.cpp" line="687"/>
         <source>&lt;b&gt;Warning: Ambiguous shortcut detected!&lt;/b&gt;</source>
-        <translation type="unfinished"></translation>
+        <translation>&lt;b&gt;Ескерту: Пернелер тіркесімі бірнеше әрекетке сәйкес келеді!&lt;/b&gt;</translation>
     </message>
 </context>
 <context>
@@ -2017,8 +2017,8 @@ They might be useful if those folders are created again.</source>
         <location filename="../tabpage.cpp" line="618"/>
         <source>%n item(s)</source>
         <translation>
-            <numerusform>%n нәрсе</numerusform>
-            <numerusform>%n нәрсе</numerusform>
+            <numerusform>%n элемент</numerusform>
+            <numerusform>%n элемент</numerusform>
         </translation>
     </message>
     <message numerus="yes">
@@ -2040,8 +2040,8 @@ They might be useful if those folders are created again.</source>
         <location filename="../tabpage.cpp" line="864"/>
         <source>%n item(s) selected</source>
         <translation>
-            <numerusform>%n нәрсе таңдалды</numerusform>
-            <numerusform>%n нәрсе таңдалды</numerusform>
+            <numerusform>%n элемент таңдалды</numerusform>
+            <numerusform>%n элемент таңдалды</numerusform>
         </translation>
     </message>
 </context>
@@ -2056,8 +2056,8 @@ They might be useful if those folders are created again.</source>
         <location filename="../view.cpp" line="60"/>
         <source>Do you want to open these %1 files?</source>
         <translation>
-            <numerusform>Бұл %1 файлды ашқыңыз келе ме?</numerusform>
-            <numerusform>Бұл %1 файлды ашқыңыз келе ме?</numerusform>
+            <numerusform>Бұл %1 файлды ашу керек пе?</numerusform>
+            <numerusform>Бұл %1 файлды ашу керек пе?</numerusform>
         </translation>
     </message>
     <message>
@@ -2102,18 +2102,18 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="35"/>
         <source>Behavior</source>
-        <translation>Мінез-құлығы</translation>
+        <translation>Әрекет етуі</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="50"/>
         <location filename="../preferences.ui" line="647"/>
         <source>Thumbnail</source>
-        <translation>Кіші көріністер</translation>
+        <translation>Нобайлар</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="55"/>
         <source>Volume</source>
-        <translation>Бөлім</translation>
+        <translation>Тасушылар</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="60"/>
@@ -2143,12 +2143,12 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="367"/>
         <source>Size of thumbnails:</source>
-        <translation>Кіші көріністер өлшемі:</translation>
+        <translation>Нобайлар өлшемі:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="381"/>
         <source>Size of side pane icons:</source>
-        <translation>Бүйір панелі таңбашалар өлшемі:</translation>
+        <translation>Бүйірлік панель таңбашаларының өлшемі:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="313"/>
@@ -2163,12 +2163,12 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="564"/>
         <source>Always show the tab bar</source>
-        <translation>Беттер панелін әрқашан көрсету</translation>
+        <translation>Беттер жолағын әрқашан көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="571"/>
         <source>Show &apos;Close&apos; buttons on tabs	</source>
-        <translation>Беттерде &apos;Жабу&apos; батырмаларын көрсету	</translation>
+        <translation>Беттерде «Жабу» батырмаларын көрсету	</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="585"/>
@@ -2203,12 +2203,12 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="124"/>
         <source> sec</source>
-        <translation> сек</translation>
+        <translation> с</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="180"/>
         <source>File Operations</source>
-        <translation>Файл операциялары</translation>
+        <translation>Файл әрекеттері</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="186"/>
@@ -2218,32 +2218,32 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="193"/>
         <source>Move deleted files to Trash instead of erasing from disk</source>
-        <translation>Өшірілген файлдарды дискіден жоюдың орнына &quot;қоқыс шелегіне&quot; жылжыту.</translation>
+        <translation>Файлдарды дискіден біржола өшірудің орнына қоқыс шелегіне жылжыту</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="656"/>
         <source>Show thumbnails of files</source>
-        <translation>Файлдардың кіші көріністерін көрсету</translation>
+        <translation>Файл нобайларын көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="663"/>
         <source>Only show thumbnails for local files</source>
-        <translation>Кіші көріністерді тек жергілікті файлдар үшін көрсету</translation>
+        <translation>Тек жергілікті файлдардың нобайларын көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="40"/>
         <source>Display</source>
-        <translation>Түрі</translation>
+        <translation>Көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="65"/>
         <source>Shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Пернелер тіркесімдері</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="95"/>
         <source>If this is unchecked, the DE setting will be used.</source>
-        <translation>Егер бұл белгіленбесе, жұмыс үстел ортасы баптауы қолданылады.</translation>
+        <translation>Бұл баптау сөндірулі болса, жұмыс үстелі ортасының баптауы қолданылады.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="108"/>
@@ -2274,19 +2274,19 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="200"/>
         <source>Erase files on removable media instead of Trash creation</source>
-        <translation>Ауыстырмалы тасымалдағыштарда &quot;қоқыс шелегін&quot; жасаудың орнына файлдарды өшіру</translation>
+        <translation>Алынбалы тасушыда қоқыс шелегін жасаудың орнына файлдарды біржола өшіру</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="207"/>
         <source>Confirm before moving files into Trash</source>
-        <translation>Файлдарды &quot;қоқыс шелегіне&quot; тастау алдында растау</translation>
+        <translation>Файлдарды қоқыс шелегіне жылжытпас бұрын растау</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="214"/>
         <location filename="../preferences.ui" line="414"/>
         <location filename="../preferences.ui" line="424"/>
         <source>Requires application restart to take effect completely</source>
-        <translation>Толық күшіне енуі үшін қолданбаны қайта іске қосу керек</translation>
+        <translation>Өзгерісті толық қолдану үшін қолданбаны қайта іске қосу керек</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="217"/>
@@ -2301,25 +2301,25 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="249"/>
         <source>Number of recent files:</source>
-        <translation>Соңғы файлдар саны:</translation>
+        <translation>Жуырдағы файлдар саны:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="330"/>
         <location filename="../preferences.ui" line="340"/>
         <source>Used by Icon View</source>
-        <translation>Таңбашалар көрінісі қолданады</translation>
+        <translation>Таңбашалар көрінісінде қолданылады</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="347"/>
         <location filename="../preferences.ui" line="357"/>
         <source>Used by Compact View and Detailed List View</source>
-        <translation>Ықшам көрініс пен толық тізім көрінісі қолданады</translation>
+        <translation>Ықшам көріністе және толық тізім көрінісінде қолданылады</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="364"/>
         <location filename="../preferences.ui" line="374"/>
         <source>Used by Thumbnail View</source>
-        <translation>Нобайлар көрінісі қолданады</translation>
+        <translation>Нобайлар көрінісінде қолданылады</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="394"/>
@@ -2329,22 +2329,22 @@ They might be useful if those folders are created again.</source>
     <message>
         <location filename="../preferences.ui" line="407"/>
         <source>Treat backup files as hidden</source>
-        <translation>Резервтік файлдарды жасырын деп есептеу</translation>
+        <translation>Сақтық көшірме файлдарын жасырын файл деп санау</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="427"/>
         <source>Show icons of hidden files shadowed</source>
-        <translation>Жасырын файлдардың таңбашаларын көлеңкеленген түрде көрсету</translation>
+        <translation>Жасырын файлдардың таңбашаларын көмескі етіп көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="464"/>
         <source>Minimum item margins in icon view:</source>
-        <translation>Таңбашалар көрінісіндегі элементтердің минималды шет өрістері:</translation>
+        <translation>Таңбашалар көрінісіндегі элементтердің ең кіші шегіністері:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="471"/>
         <source>3 px by default.</source>
-        <translation>Үнсіз келісім бойынша - 3 пиксель.</translation>
+        <translation>Әдепкі бойынша 3 пиксель.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="474"/>
@@ -2373,8 +2373,8 @@ A space is also reserved for 3 lines of text.</source>
         <location filename="../preferences.ui" line="560"/>
         <source>When unchecked, the tab bar will be shown
 only if there are more than one tab.</source>
-        <translation>Белгі алынған жағдайда, беттер панелі тек
-бірден көп бет болғанда ғана көрсетіледі.</translation>
+        <translation>Бұл баптау сөндірулі болса, беттер жолағы
+бірнеше бет ашылғанда ғана көрсетіледі.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="578"/>
@@ -2392,14 +2392,14 @@ only if there are more than one tab.</source>
         <source>The built-in thumbnailer makes thumbnails of images that are supported by Qt.
 
 Usually, most image types are supported. The default size limit is 4 MiB.</source>
-        <translation>Ішкі нобай жасаушы Qt қолдайтын суреттердің нобайларын жасайды.
+        <translation>Кірістірілген нобай жасағыш Qt қолдайтын суреттерден нобай жасайды.
 
-Әдетте, суреттердің көптеген түрлеріне қолдау көрсетіледі. Әдепкі өлшем шегі — 4 МиБ.</translation>
+Әдетте сурет түрлерінің көбі қолданылады. Әдепкі өлшем шегі — 4 МиБ.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="675"/>
         <source>Image size limit for built-in thumbnailer:</source>
-        <translation>Ішкі нобай жасаушы үшін сурет өлшемінің шегі:</translation>
+        <translation>Кірістірілген нобай жасағышқа арналған сурет өлшемінің шегі:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="687"/>
@@ -2413,14 +2413,14 @@ Usually, most image types are supported. The default size limit is 4 MiB.</sourc
         <source>If existing, external thumbnailers are used for videos, PDF documents, etc.
 
 A value of -1 means that there is no limit for the file size (the default).</source>
-        <translation>Егер бар болса, видеолар, PDF құжаттары және т.б. үшін сыртқы нобай жасаушылар қолданылады.
+        <translation>Видеолар, PDF құжаттары және т.б. файлдар үшін қолжетімді сыртқы нобай жасағыштар қолданылады.
 
--1 мәні файл өлшеміне шектеу жоқ екенін білдіреді (әдепкі).</translation>
+-1 мәні файл өлшемі шектелмейтінін білдіреді (әдепкі).</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="708"/>
         <source>File size limit for external thumbnailers:</source>
-        <translation>Сыртқы нобай жасаушылар үшін файл өлшемінің шегі:</translation>
+        <translation>Сыртқы нобай жасағыштарға арналған файл өлшемінің шегі:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="720"/>
@@ -2432,12 +2432,14 @@ A value of -1 means that there is no limit for the file size (the default).</sou
         <source>Disable this if folders are opened slowly inside network mounts.
 
 Open folders should be reloaded after changing this.</source>
-        <translation type="unfinished"></translation>
+        <translation>Желілік ресурстағы бумалар баяу ашылса, бұл баптауды сөндіріңіз.
+
+Баптауды өзгерткен соң, ашық бумаларды қайта жүктеңіз.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="744"/>
         <source>Show custom folder icons</source>
-        <translation type="unfinished"></translation>
+        <translation>Бумаларға тағайындалған таңбашаларды көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="850"/>
@@ -2454,7 +2456,7 @@ Open folders should be reloaded after changing this.</source>
         <source>Example: qterminal
 It is the name of the executable file.</source>
         <translation>Мысалы: qterminal
-Бұл орындалатын файлдың аты.</translation>
+Бұл орындалатын файлдың атауы.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="877"/>
@@ -2467,20 +2469,20 @@ It is the name of the executable file.</source>
 It can be left empty if the terminal is already supported
 or does not have such an option; required otherwise.</source>
         <translation>Мысалы: -e
-Егер терминалға қолдау көрсетілген болса немесе ондай опция
-болмаса, оны бос қалдыруға болады; әйтпесе толтыру қажет.</translation>
+Терминалға қолдау көрсетілсе немесе онда мұндай опция болмаса,
+өрісті бос қалдыруға болады; басқа жағдайда оны толтырыңыз.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="896"/>
         <source>Custom option(s):</source>
-        <translation>Реттелетін опция(лар):</translation>
+        <translation>Пайдаланушылық опциялар:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="903"/>
         <source>This is optional, depends on the terminal,
 and can be any group of custom options.</source>
-        <translation>Бұл міндетті емес, терминалға байланысты болады
-және кез келген таңдамалы опциялар тобы болуы мүмкін.</translation>
+        <translation>Бұл өріс міндетті емес, мәндері терминалға байланысты.
+Мұнда кез келген пайдаланушылық опциялар тобын көрсетуге болады.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="981"/>
@@ -2490,59 +2492,60 @@ and can be any group of custom options.</source>
     <message>
         <location filename="../preferences.ui" line="996"/>
         <source>Maximum search history:</source>
-        <translation>Іздеу журналының максималды саны:</translation>
+        <translation>Іздеу тарихындағы жазбалардың ең көп саны:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1010"/>
         <source>Clear search history</source>
-        <translation>Іздеу журналын тазарту</translation>
+        <translation>Іздеу тарихын тазарту</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1017"/>
         <source>Does not work with the detailed list mode</source>
-        <translation>Толық ақпаратты тізім режимімен жұмыс істемейді</translation>
+        <translation>Толық тізім режимінде жұмыс істемейді</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1020"/>
         <source>Use incremental listing when searching</source>
-        <translation>Іздеу кезінде өсімді тізімдеуді пайдалану</translation>
+        <translation>Іздеу нәтижелерін табылған сайын тізімге қосу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1047"/>
         <source>Filter...</source>
-        <translation type="unfinished"></translation>
+        <translation>Сүзгілеу...</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1057"/>
         <source>Double click a shortcut to change it.
 Use a modifier key to clear a shortcut in the editing mode.</source>
-        <translation type="unfinished"></translation>
+        <translation>Өзгерту үшін пернелер тіркесімін екі рет шертіңіз.
+Тіркесімді тазарту үшін түзету режимінде модификатор пернесін басыңыз.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1077"/>
         <source>Action</source>
-        <translation type="unfinished">Әрекет</translation>
+        <translation>Әрекет</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1082"/>
         <source>Shortcut</source>
-        <translation type="unfinished">Жарлық</translation>
+        <translation>Пернелер тіркесімі</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1087"/>
         <location filename="../preferences.ui" line="1120"/>
         <source>Default</source>
-        <translation type="unfinished"></translation>
+        <translation>Әдепкі</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1117"/>
         <source>Restore default shortcuts</source>
-        <translation type="unfinished"></translation>
+        <translation>Әдепкі пернелер тіркесімдерін қалпына келтіру</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="1141"/>
         <source>Application restart is needed for changes to take effect.</source>
-        <translation>Өзгерістер күшіне енуі үшін қолданбаны қайта іске қосу керек.</translation>
+        <translation>Өзгерістерді қолдану үшін қолданбаны қайта іске қосу керек.</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="141"/>
@@ -2552,7 +2555,7 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="134"/>
         <source>Show folder context menu with Ctrl + right click</source>
-        <translation>Буманың контекстік мәзірін Ctrl + оң жақ шерту арқылы көрсету</translation>
+        <translation>Ctrl пернесін басып, оң жақ батырмамен шерткенде буманың контекстік мәзірін көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="234"/>
@@ -2567,22 +2570,22 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="417"/>
         <source>Always show real file names</source>
-        <translation>Әрқашан файлдардың нақты аттарын көрсету</translation>
+        <translation>Файлдардың нақты атауларын әрқашан көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="434"/>
         <source>Do not show file tooltips</source>
-        <translation>Файлдардың қалқымалы нұсқауларын көрсетпеу</translation>
+        <translation>Файлдардың қалқымалы көмегін көрсетпеу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="441"/>
         <source>Disable smooth scrolling</source>
-        <translation>Тегіс айналдыруды сөндіру</translation>
+        <translation>Бірқалыпты айналдыруды сөндіру</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="653"/>
         <source>Needs ffmpegthumbnailer</source>
-        <translation>ffmpegthumbnailer қажет етеді</translation>
+        <translation>ffmpegthumbnailer қажет</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="771"/>
@@ -2597,27 +2600,27 @@ Use a modifier key to clear a shortcut in the editing mode.</source>
     <message>
         <location filename="../preferences.ui" line="784"/>
         <source>Mount removable media automatically when they are inserted</source>
-        <translation>Алынатын тасушылар салынғанда оларды автоматты түрде тіркеу</translation>
+        <translation>Алынбалы тасушылар қосылғанда оларды автоматты түрде тіркеу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="791"/>
         <source>Show available options for removable media when they are inserted</source>
-        <translation>Алынатын тасушылар салынғанда олар үшін қолжетімді опцияларды көрсету</translation>
+        <translation>Алынбалы тасушылар қосылғанда қолжетімді әрекеттерді көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="801"/>
         <source>When removable medium unmounted:</source>
-        <translation>Алынатын тасушы ажыратылғанда:</translation>
+        <translation>Алынбалы тасушы тіркеуден шығарылғанда:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="807"/>
         <source>Close &amp;tab containing removable medium</source>
-        <translation>Алынатын тасушысы бар &amp;бетті жабу</translation>
+        <translation>Алынбалы тасушы ашылған &amp;бетті жабу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="814"/>
         <source>Chan&amp;ge folder in the tab to home folder</source>
-        <translation>Беттегі буманы үй бумасына өзге&amp;рту</translation>
+        <translation>Бетте үй бумасына &amp;ауысу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="841"/>
@@ -2639,7 +2642,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="935"/>
         <source>Archiver in&amp;tegration:</source>
-        <translation>Архивтеушімен і&amp;нтеграция:</translation>
+        <translation>Архивтеушімен бірі&amp;ктіру:</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="951"/>
@@ -2649,7 +2652,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="957"/>
         <source>Show only user defined templates in menu</source>
-        <translation>Мәзірде тек пайдаланушы анықтаған үлгілерді көрсету</translation>
+        <translation>Мәзірде пайдаланушы жасаған үлгілерді ғана көрсету</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="964"/>
@@ -2659,7 +2662,7 @@ lxsudo dbus-run-session -- %s</translation>
     <message>
         <location filename="../preferences.ui" line="971"/>
         <source>Run default application after creation from template</source>
-        <translation>Үлгіден жасағаннан кейін әдепкі қолданбаны іске қосу</translation>
+        <translation>Үлгіден файл жасағаннан кейін әдепкі қолданбаны іске қосу</translation>
     </message>
     <message>
         <location filename="../preferences.ui" line="400"/>
@@ -2674,7 +2677,7 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="247"/>
         <location filename="../bulkrename.cpp" line="288"/>
         <source>Renaming files...</source>
-        <translation>Файлдардың атын өзгерту...</translation>
+        <translation>Файлдардың атаулары өзгертілуде...</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="185"/>
@@ -2695,7 +2698,7 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="254"/>
         <location filename="../bulkrename.cpp" line="295"/>
         <source>Renaming is aborted.</source>
-        <translation>Атын өзгерту тоқтатылды.</translation>
+        <translation>Атау өзгерту әрекеті тоқтатылды.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="220"/>
@@ -2715,29 +2718,29 @@ lxsudo dbus-run-session -- %s</translation>
         <location filename="../bulkrename.cpp" line="277"/>
         <location filename="../bulkrename.cpp" line="319"/>
         <source>No file could be renamed.</source>
-        <translation>Бірде-бір файлдың атын өзгерту мүмкін болмады.</translation>
+        <translation>Бірде-бір файлдың атауын өзгерту мүмкін болмады.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="224"/>
         <location filename="../bulkrename.cpp" line="281"/>
         <location filename="../bulkrename.cpp" line="323"/>
         <source>Some files could not be renamed.</source>
-        <translation>Кейбір файлдардың атын өзгерту мүмкін болмады.</translation>
+        <translation>Кейбір файлдардың атауын өзгерту мүмкін болмады.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="234"/>
         <source>Nothing to find.</source>
-        <translation>Табатын ештеңе жоқ.</translation>
+        <translation>Іздейтін ештеңе жоқ.</translation>
     </message>
     <message>
         <location filename="../bulkrename.cpp" line="243"/>
         <source>Invalid regular expression.</source>
-        <translation>Тұрақты өрнек қате.</translation>
+        <translation>Тұрақты өрнек жарамсыз.</translation>
     </message>
     <message>
         <location filename="../tabpage.cpp" line="1192"/>
         <source>Cannot open as Admin.</source>
-        <translation>Әкімші ретінде ашу мүмкін емес.</translation>
+        <translation>Әкімші құқықтарымен ашу мүмкін емес.</translation>
     </message>
 </context>
 </TS>
